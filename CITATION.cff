@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "RACK: schematics, netlists and results for category and PL determination from electrical schematics"
+authors:
+  - family-names: Skupny
+    given-names: Michał
+    affiliation: "Poznan University of Technology"
+license: CC-BY-4.0
+version: "v4_07_01_00"
+date-released: "2026-12-14"

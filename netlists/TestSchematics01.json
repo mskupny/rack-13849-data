@@ -1,0 +1,8043 @@
+{
+  "metadata": {
+    "name": "TestSchematics01",
+    "title": "TestSchematics01",
+    "domain": "iso13849",
+    "imported_from": "sources/ecad/TestSchematics01.qet",
+    "imported": "2026-12-01T15:36:17+00:00",
+    "parser": {
+      "source_format": "qet",
+      "mapping": "qet__iso13849",
+      "rules": "rules_iso13849"
+    },
+    "source_file": "TestSchematics01.qet"
+  },
+  "elements": [
+    {
+      "id": "10K1",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "10K1",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 10,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "10K1",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "10K2",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "10K2",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 10,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "10K2",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "10U1",
+      "type": "pnoz_s4",
+      "IO": "Logic",
+      "name": "10U1",
+      "description": "",
+      "attributes": {
+        "safety_rated": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "device_kind": {
+          "value": "safety_relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "semantic_role": {
+          "value": "Logic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "PILZ",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 10,
+      "component_hint": {
+        "manufacturer": "PILZ",
+        "designation": "PNOZ S4"
+      },
+      "functional_node": "10U1",
+      "component": {
+        "component_id": "pilz-750104-1b3cd270",
+        "use_case_id": "uc-1-644be705de54",
+        "parameter_model": "DeviceType1",
+        "part_number": "750104",
+        "identifier": "750104 V1.0",
+        "rack_roles": [
+          "logic"
+        ],
+        "library": {
+          "version": "3.1.3",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 2.31e-09,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        }
+      }
+    },
+    {
+      "id": "11B1.1",
+      "type": "i11-s213",
+      "IO": "Input",
+      "name": "11B1.1",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "guard_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SICK",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "page": 11,
+      "component_hint": {
+        "manufacturer": "SICK",
+        "designation": "i11-S213"
+      },
+      "functional_node": "11B1",
+      "component": {
+        "component_id": "sick-i11-s213-66e42a24",
+        "use_case_id": "uc-1-769ef9d7aa80",
+        "parameter_model": "DeviceType3",
+        "part_number": "i11-S213",
+        "identifier": "i11-S213 V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 4000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      }
+    },
+    {
+      "id": "11B1.2",
+      "type": "i11-s213",
+      "IO": "Input",
+      "name": "11B1.2",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "guard_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SICK",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "user",
+          "entry": "user"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "page": 11,
+      "component_hint": {
+        "manufacturer": "SICK",
+        "designation": "i11-S213"
+      },
+      "functional_node": "11B1",
+      "component": {
+        "component_id": "sick-i11-s213-66e42a24",
+        "use_case_id": "uc-1-769ef9d7aa80",
+        "parameter_model": "DeviceType3",
+        "part_number": "i11-S213",
+        "identifier": "i11-S213 V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 4000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      }
+    },
+    {
+      "id": "12K1",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "12K1",
+      "description": "12A",
+      "attributes": {
+        "device_kind": {
+          "value": "contactor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "d3_type": {
+          "value": "contactor_main",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 12,
+      "parameters": {
+        "rated_current_a": {
+          "value": 12.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3M1"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 450000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 616438.3561643836,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "12K1",
+      "component": {
+        "component_id": "siemens-3rt202-3b6d6ef5",
+        "use_case_id": "uc-1-06ddbb7d7edb",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT202*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT202*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "12K2",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "12K2",
+      "description": "12A",
+      "attributes": {
+        "device_kind": {
+          "value": "contactor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "d3_type": {
+          "value": "contactor_main",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "Siemens",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 12,
+      "parameters": {
+        "rated_current_a": {
+          "value": 12.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3M1"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 450000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 616438.3561643836,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "Siemens",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "12K2",
+      "component": {
+        "component_id": "siemens-3rt202-3b6d6ef5",
+        "use_case_id": "uc-1-06ddbb7d7edb",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT202*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT202*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "12K3",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "12K3",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "contactor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "d3_type": {
+          "value": "contactor_main",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 12,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3M2"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 450000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 616438.3561643836,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "12K3",
+      "component": {
+        "component_id": "siemens-3rt202-3b6d6ef5",
+        "use_case_id": "uc-1-06ddbb7d7edb",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT202*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT202*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "12K4",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "12K4",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "contactor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "d3_type": {
+          "value": "contactor_main",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        }
+      },
+      "page": 12,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3M2"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 450000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 616438.3561643836,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "12K4",
+      "component": {
+        "component_id": "siemens-3rt202-3b6d6ef5",
+        "use_case_id": "uc-1-06ddbb7d7edb",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT202*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT202*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "12K5",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "12K5",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 12,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "12K5",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "12K6",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "12K6",
+      "description": "12A",
+      "attributes": {
+        "device_kind": {
+          "value": "contactor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "d3_type": {
+          "value": "contactor_main",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:contactor"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 12,
+      "parameters": {
+        "rated_current_a": {
+          "value": 12.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3H1"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "12K6",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "13Y1",
+      "type": "electrovanne",
+      "IO": "EndEffector",
+      "name": "13Y1",
+      "description": "0,1A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 13,
+      "parameters": {
+        "rated_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "13Y1"
+    },
+    {
+      "id": "13Y2",
+      "type": "electrovanne",
+      "IO": "EndEffector",
+      "name": "13Y2",
+      "description": "0,1A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 13,
+      "parameters": {
+        "rated_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "13Y2"
+    },
+    {
+      "id": "13Y3",
+      "type": "electrovanne",
+      "IO": "EndEffector",
+      "name": "13Y3",
+      "description": "0,1A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 13,
+      "parameters": {
+        "rated_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "13Y3"
+    },
+    {
+      "id": "13Y4",
+      "type": "electrovanne",
+      "IO": "EndEffector",
+      "name": "13Y4",
+      "description": "0,1A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 13,
+      "parameters": {
+        "rated_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "13Y4"
+    },
+    {
+      "id": "13Y5",
+      "type": "electrovanne",
+      "IO": "EndEffector",
+      "name": "13Y5",
+      "description": "0,1A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 13,
+      "parameters": {
+        "rated_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "13Y5"
+    },
+    {
+      "id": "13Y6",
+      "type": "electrovanne",
+      "IO": "EndEffector",
+      "name": "13Y6",
+      "description": "0,1A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 13,
+      "parameters": {
+        "rated_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "13Y6"
+    },
+    {
+      "id": "14A1",
+      "type": "analog_sensor",
+      "IO": "Accessory",
+      "name": "14A1",
+      "description": "Pressure Sensor",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 15,
+      "functional_node": "14A1"
+    },
+    {
+      "id": "14B1",
+      "type": "capteur_ind_no_2p",
+      "IO": "Input",
+      "name": "14B1",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "proximity_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        }
+      },
+      "page": 17,
+      "functional_node": "14B1"
+    },
+    {
+      "id": "14B2",
+      "type": "capteur_ind_no_2p",
+      "IO": "Input",
+      "name": "14B2",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "proximity_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        }
+      },
+      "page": 17,
+      "functional_node": "14B2"
+    },
+    {
+      "id": "14B3",
+      "type": "capteur_ind_no_2p",
+      "IO": "Input",
+      "name": "14B3",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "proximity_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        }
+      },
+      "page": 17,
+      "functional_node": "14B3"
+    },
+    {
+      "id": "14B4",
+      "type": "capteur_ind_no_2p",
+      "IO": "Input",
+      "name": "14B4",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "proximity_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:proximity"
+        }
+      },
+      "page": 17,
+      "functional_node": "14B4"
+    },
+    {
+      "id": "14K1",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "14K1",
+      "description": "3A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 19,
+      "parameters": {
+        "rated_current_a": {
+          "value": 3.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:13Y1"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "14K1",
+      "component": {
+        "component_id": "siemens-3rt20-cc67f204",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT20*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT20*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "14K2",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "14K2",
+      "description": "3A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 19,
+      "parameters": {
+        "rated_current_a": {
+          "value": 3.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:13Y2"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "14K2",
+      "component": {
+        "component_id": "siemens-3rt20-cc67f204",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT20*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT20*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "14K3",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "14K3",
+      "description": "3A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 19,
+      "parameters": {
+        "rated_current_a": {
+          "value": 3.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:13Y3"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "14K3",
+      "component": {
+        "component_id": "siemens-3rt20-cc67f204",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT20*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT20*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "14K4",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "14K4",
+      "description": "3A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 19,
+      "parameters": {
+        "rated_current_a": {
+          "value": 3.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:13Y4"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "14K4",
+      "component": {
+        "component_id": "siemens-3rt20-cc67f204",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT20*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT20*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "14K5",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "14K5",
+      "description": "3A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 19,
+      "parameters": {
+        "rated_current_a": {
+          "value": 3.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:13Y5"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "14K5",
+      "component": {
+        "component_id": "siemens-3rt20-cc67f204",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT20*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT20*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "14K6",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "14K6",
+      "description": "3A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 19,
+      "parameters": {
+        "rated_current_a": {
+          "value": 3.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 0.1,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:13Y6"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RT2024-1AP00"
+      },
+      "functional_node": "14K6",
+      "component": {
+        "component_id": "siemens-3rt20-cc67f204",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RT20*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Leistungsschütz 3RT | 3RT20*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "14S1.1",
+      "type": "commutateur-a-3-positions-a-m",
+      "IO": "Input",
+      "name": "14S1.1",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "selector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:selector"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:selector"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:selector"
+        }
+      },
+      "page": 15,
+      "functional_node": "14S1"
+    },
+    {
+      "id": "14S1.2",
+      "type": "commutateur-a-3-positions-a-m",
+      "IO": "Input",
+      "name": "14S1.2",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "selector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:selector"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:selector"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:selector"
+        }
+      },
+      "page": 15,
+      "functional_node": "14S1"
+    },
+    {
+      "id": "14S2",
+      "type": "poussoir",
+      "IO": "Input",
+      "name": "14S2",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "pushbutton",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        }
+      },
+      "page": 17,
+      "functional_node": "14S2"
+    },
+    {
+      "id": "14S3",
+      "type": "poussoir",
+      "IO": "Input",
+      "name": "14S3",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "pushbutton",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        }
+      },
+      "page": 17,
+      "functional_node": "14S3"
+    },
+    {
+      "id": "14S4",
+      "type": "poussoir",
+      "IO": "Input",
+      "name": "14S4",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "pushbutton",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        }
+      },
+      "page": 17,
+      "functional_node": "14S4"
+    },
+    {
+      "id": "14S5",
+      "type": "poussoir",
+      "IO": "Input",
+      "name": "14S5",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "pushbutton",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:pushbutton"
+        }
+      },
+      "page": 17,
+      "functional_node": "14S5"
+    },
+    {
+      "id": "14U1",
+      "type": "6es7_223-1bh32-0xb0__p2",
+      "IO": "Logic",
+      "name": "14U1",
+      "description": "",
+      "attributes": {
+        "safety_rated": {
+          "value": false,
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:plc_standard"
+        },
+        "device_kind": {
+          "value": "plc",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:plc_standard"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:plc_standard"
+        },
+        "semantic_role": {
+          "value": "Logic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "Siemens",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        },
+        "flag_standard_logic_in_channel": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:standard_logic_in_channel"
+        }
+      },
+      "page": 19,
+      "component_hint": {
+        "manufacturer": "Siemens",
+        "designation": "6ES7223-1BH32-0XB0"
+      },
+      "functional_node": "14U1"
+    },
+    {
+      "id": "14U2",
+      "type": "ktp700-2",
+      "IO": "Accessory",
+      "name": "14U2",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 14,
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "6AV2123-2GB03-0AX0"
+      },
+      "functional_node": "14U2"
+    },
+    {
+      "id": "2F1",
+      "type": "disjonct-m_1f",
+      "IO": "Accessory",
+      "name": "2F1",
+      "description": "well_tried",
+      "attributes": {
+        "device_kind": {
+          "value": "circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "protection": {
+          "value": [
+            "circuit_breaker"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 2,
+      "functional_node": "2F1"
+    },
+    {
+      "id": "2S1",
+      "type": "inter_sectionneur_tri",
+      "IO": "Accessory",
+      "name": "2S1",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "disconnector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:disconnector"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:disconnector"
+        },
+        "d3_type": {
+          "value": "disconnector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:disconnector"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "EATON",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 2,
+      "component_hint": {
+        "manufacturer": "EATON",
+        "designation": "041097"
+      },
+      "functional_node": "2S1"
+    },
+    {
+      "id": "2U1",
+      "type": "2080_ps120_240vac",
+      "IO": "Accessory",
+      "name": "2U1",
+      "description": "10A",
+      "attributes": {
+        "device_kind": {
+          "value": "power_supply",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:power_supply"
+        },
+        "power_source": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:power_supply"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:power_supply"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "Siemens",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 2,
+      "parameters": {
+        "rated_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "Siemens",
+        "designation": "6EP1336-2BA10"
+      },
+      "functional_node": "2U1"
+    },
+    {
+      "id": "2X1",
+      "type": "bornier5x",
+      "IO": "Accessory",
+      "name": "2X1",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "terminal_strip",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:terminal_strip_symbol"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 2,
+      "functional_node": "2X1"
+    },
+    {
+      "id": "3F1",
+      "type": "fa4202_disjoncteur_moteur_3p",
+      "IO": "Accessory",
+      "name": "3F1",
+      "description": "16A",
+      "attributes": {
+        "device_kind": {
+          "value": "motor_circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "protection": {
+          "value": [
+            "thermal",
+            "overload"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SCHNEIDER",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 16.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3M1"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SCHNEIDER",
+        "designation": "GV2ME08AP"
+      },
+      "functional_node": "3F1"
+    },
+    {
+      "id": "3F2",
+      "type": "fa4202_disjoncteur_moteur_3p",
+      "IO": "Accessory",
+      "name": "3F2",
+      "description": "2,5A",
+      "attributes": {
+        "device_kind": {
+          "value": "motor_circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "protection": {
+          "value": [
+            "thermal",
+            "overload"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SCHNEIDER",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.5,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "load_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3M2"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SCHNEIDER",
+        "designation": "GV2ME08AP"
+      },
+      "functional_node": "3F2"
+    },
+    {
+      "id": "3F3",
+      "type": "fa4202_disjoncteur_moteur_3p",
+      "IO": "Accessory",
+      "name": "3F3",
+      "description": "16A",
+      "attributes": {
+        "device_kind": {
+          "value": "motor_circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "protection": {
+          "value": [
+            "thermal",
+            "overload"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SCHNEIDER",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 16.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SCHNEIDER",
+        "designation": "GV2ME08AP"
+      },
+      "functional_node": "3F3"
+    },
+    {
+      "id": "3F4",
+      "type": "fa4202_disjoncteur_moteur_3p",
+      "IO": "Accessory",
+      "name": "3F4",
+      "description": "16A",
+      "attributes": {
+        "device_kind": {
+          "value": "motor_circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "protection": {
+          "value": [
+            "thermal",
+            "overload"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor_breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SCHNEIDER",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 16.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SCHNEIDER",
+        "designation": "GV2ME08AP"
+      },
+      "functional_node": "3F4"
+    },
+    {
+      "id": "3H1",
+      "type": "appareil_de_chauffage",
+      "IO": "EndEffector",
+      "name": "3H1",
+      "description": "10A",
+      "attributes": {
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "3H1"
+    },
+    {
+      "id": "3M1",
+      "type": "moto_ac_3ph",
+      "IO": "EndEffector",
+      "name": "3M1",
+      "description": "10A",
+      "attributes": {
+        "device_kind": {
+          "value": "motor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor"
+        },
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "3M1"
+    },
+    {
+      "id": "3M2",
+      "type": "moto_ac_3ph",
+      "IO": "EndEffector",
+      "name": "3M2",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "motor",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:motor"
+        },
+        "semantic_role": {
+          "value": "EndEffector",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        }
+      },
+      "functional_node": "3M2"
+    },
+    {
+      "id": "4K1",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "4K1",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 4,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "4K1",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "4K2",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "4K2",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 4,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "4K2",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "4S1.1",
+      "type": "estop_2nc_guided",
+      "IO": "Input",
+      "name": "4S1.1",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "emergency_stop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "d3_type": {
+          "value": "estop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:type_guided"
+        }
+      },
+      "page": 4,
+      "functional_node": "4S1"
+    },
+    {
+      "id": "4S1.2",
+      "type": "estop_2nc_guided",
+      "IO": "Input",
+      "name": "4S1.2",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "emergency_stop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "d3_type": {
+          "value": "estop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:type_guided"
+        }
+      },
+      "page": 4,
+      "functional_node": "4S1"
+    },
+    {
+      "id": "4S1.3",
+      "type": "estop_2nc_guided",
+      "IO": "Input",
+      "name": "4S1.3",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "emergency_stop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "d3_type": {
+          "value": "estop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:type_guided"
+        }
+      },
+      "page": 4,
+      "functional_node": "4S1"
+    },
+    {
+      "id": "4U1",
+      "type": "pnoz_s4",
+      "IO": "Logic",
+      "name": "4U1",
+      "description": "",
+      "attributes": {
+        "safety_rated": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "device_kind": {
+          "value": "safety_relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "semantic_role": {
+          "value": "Logic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "PILZ",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 4,
+      "component_hint": {
+        "manufacturer": "PILZ",
+        "designation": "PNOZ S4"
+      },
+      "functional_node": "4U1",
+      "component": {
+        "component_id": "pilz-750104-1b3cd270",
+        "use_case_id": "uc-1-644be705de54",
+        "parameter_model": "DeviceType1",
+        "part_number": "750104",
+        "identifier": "750104 V1.0",
+        "rack_roles": [
+          "logic"
+        ],
+        "library": {
+          "version": "3.1.3",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 2.31e-09,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        }
+      }
+    },
+    {
+      "id": "5S1.1",
+      "type": "estop_2nc_guided",
+      "IO": "Input",
+      "name": "5S1.1",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "emergency_stop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "d3_type": {
+          "value": "estop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:type_guided"
+        }
+      },
+      "page": 5,
+      "functional_node": "5S1"
+    },
+    {
+      "id": "5S1.2",
+      "type": "estop_2nc_guided",
+      "IO": "Input",
+      "name": "5S1.2",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "emergency_stop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "d3_type": {
+          "value": "estop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:type_guided"
+        }
+      },
+      "page": 5,
+      "functional_node": "5S1"
+    },
+    {
+      "id": "5S1.3",
+      "type": "estop_2nc_guided",
+      "IO": "Input",
+      "name": "5S1.3",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "emergency_stop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "d3_type": {
+          "value": "estop",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:estop"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:type_guided"
+        }
+      },
+      "page": 5,
+      "functional_node": "5S1"
+    },
+    {
+      "id": "6K1",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "6K1",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 6,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "6K1",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "6K2",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "6K2",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 6,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "6K2",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "6U1",
+      "type": "pnoz_s4",
+      "IO": "Logic",
+      "name": "6U1",
+      "description": "",
+      "attributes": {
+        "safety_rated": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "device_kind": {
+          "value": "safety_relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "semantic_role": {
+          "value": "Logic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "PILZ",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 6,
+      "component_hint": {
+        "manufacturer": "PILZ",
+        "designation": "PNOZ S4"
+      },
+      "functional_node": "6U1",
+      "component": {
+        "component_id": "pilz-750104-1b3cd270",
+        "use_case_id": "uc-1-644be705de54",
+        "parameter_model": "DeviceType1",
+        "part_number": "750104",
+        "identifier": "750104 V1.0",
+        "rack_roles": [
+          "logic"
+        ],
+        "library": {
+          "version": "3.1.3",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 2.31e-09,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      }
+    },
+    {
+      "id": "7BG1.R.1",
+      "type": "c4000_eco_r",
+      "IO": "Input",
+      "name": "7BG1.R.1",
+      "description": "Reciever",
+      "attributes": {
+        "device_kind": {
+          "value": "light_curtain",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:espe"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:espe"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 7,
+      "functional_node": "7BG1",
+      "component": {
+        "component_id": "sick-c4xx-xxxxxxxx0-stand-alone-fda8aad4",
+        "use_case_id": "uc-1-9e1efa3b9460",
+        "parameter_model": "DeviceType1",
+        "part_number": "C4xx-xxxxxxxx0_[Stand-Alone]",
+        "identifier": "C4000_[Stand-Alone] V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 1.5e-08,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        }
+      }
+    },
+    {
+      "id": "7BG1.R.2",
+      "type": "c4000_eco_r",
+      "IO": "Input",
+      "name": "7BG1.R.2",
+      "description": "Reciever",
+      "attributes": {
+        "device_kind": {
+          "value": "light_curtain",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:espe"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:espe"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 7,
+      "functional_node": "7BG1",
+      "component": {
+        "component_id": "sick-c4xx-xxxxxxxx0-stand-alone-fda8aad4",
+        "use_case_id": "uc-1-9e1efa3b9460",
+        "parameter_model": "DeviceType1",
+        "part_number": "C4xx-xxxxxxxx0_[Stand-Alone]",
+        "identifier": "C4000_[Stand-Alone] V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 1.5e-08,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        }
+      }
+    },
+    {
+      "id": "7BG1.S",
+      "type": "c4000_eco_s",
+      "IO": "Accessory",
+      "name": "7BG1.S",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "light_curtain",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:espe"
+        },
+        "device_class": {
+          "value": "electronic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:espe"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 7,
+      "functional_node": "7BG1",
+      "component": {
+        "component_id": "sick-c4xx-xxxxxxxx0-stand-alone-fda8aad4",
+        "use_case_id": "uc-1-9e1efa3b9460",
+        "parameter_model": "DeviceType1",
+        "part_number": "C4xx-xxxxxxxx0_[Stand-Alone]",
+        "identifier": "C4000_[Stand-Alone] V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 1.5e-08,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        }
+      }
+    },
+    {
+      "id": "8K1",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "8K1",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 8,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "8K1",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "8K2",
+      "type": "bobine3",
+      "IO": "Logic",
+      "name": "8K2",
+      "description": "2A",
+      "attributes": {
+        "device_kind": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "d3_type": {
+          "value": "relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:relay"
+        },
+        "semantic_role": {
+          "value": "Output",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:coil_driven_by_logic"
+        },
+        "manufacturer": {
+          "value": "SIEMENS",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 8,
+      "parameters": {
+        "rated_current_a": {
+          "value": 2.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:comment"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10": {
+          "value": 1000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "rdf_percent": {
+          "value": 73.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 1369863.0136986303,
+          "source": "computed",
+          "entry": "auto",
+          "method": "Calculated as B10 / (RDF / 100)"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "component_hint": {
+        "manufacturer": "SIEMENS",
+        "designation": "3RH2140-1BB40"
+      },
+      "functional_node": "8K2",
+      "component": {
+        "component_id": "siemens-3rh2-5c6513ed",
+        "use_case_id": "uc-1-7524bc086a8e",
+        "parameter_model": "DeviceType3",
+        "part_number": "3RH2*",
+        "identifier": "SIRIUS Schütze / Motorstarter | Hilfsschütz 3RH | 3RH2*",
+        "rack_roles": [
+          "output"
+        ],
+        "library": {
+          "version": "1.19.0",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      }
+    },
+    {
+      "id": "8U1",
+      "type": "pnoz_s4",
+      "IO": "Logic",
+      "name": "8U1",
+      "description": "",
+      "attributes": {
+        "safety_rated": {
+          "value": true,
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "device_kind": {
+          "value": "safety_relay",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:safety_relay"
+        },
+        "semantic_role": {
+          "value": "Logic",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "PILZ",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        }
+      },
+      "page": 8,
+      "component_hint": {
+        "manufacturer": "PILZ",
+        "designation": "PNOZ S4"
+      },
+      "functional_node": "8U1",
+      "component": {
+        "component_id": "pilz-750104-1b3cd270",
+        "use_case_id": "uc-1-644be705de54",
+        "parameter_model": "DeviceType1",
+        "part_number": "750104",
+        "identifier": "750104 V1.0",
+        "rack_roles": [
+          "logic"
+        ],
+        "library": {
+          "version": "3.1.3",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "pl": {
+          "value": "e",
+          "source": "library",
+          "entry": "auto"
+        },
+        "sil_cl": {
+          "value": 3,
+          "source": "library",
+          "entry": "auto"
+        },
+        "pfhd_per_hour": {
+          "value": 2.31e-09,
+          "source": "library",
+          "entry": "auto"
+        },
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "category_capability": {
+          "value": "4",
+          "source": "library",
+          "entry": "auto"
+        }
+      }
+    },
+    {
+      "id": "9B1.1",
+      "type": "i11-s213",
+      "IO": "Input",
+      "name": "9B1.1",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "guard_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SICK",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        },
+        "contact": {
+          "value": "NC",
+          "source": "user",
+          "entry": "user"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "page": 9,
+      "component_hint": {
+        "manufacturer": "SICK",
+        "designation": "i11-S213"
+      },
+      "functional_node": "9B1",
+      "component": {
+        "component_id": "sick-i11-s213-66e42a24",
+        "use_case_id": "uc-1-769ef9d7aa80",
+        "parameter_model": "DeviceType3",
+        "part_number": "i11-S213",
+        "identifier": "i11-S213 V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 4000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      }
+    },
+    {
+      "id": "9B1.2",
+      "type": "i11-s213",
+      "IO": "Input",
+      "name": "9B1.2",
+      "description": "Guided",
+      "attributes": {
+        "device_kind": {
+          "value": "guard_switch",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:guard_switch"
+        },
+        "semantic_role": {
+          "value": "Input",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        },
+        "manufacturer": {
+          "value": "SICK",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:manufacturer"
+        },
+        "contact": {
+          "value": "NO",
+          "source": "user",
+          "entry": "user"
+        },
+        "positive_opening": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      },
+      "page": 9,
+      "component_hint": {
+        "manufacturer": "SICK",
+        "designation": "i11-S213"
+      },
+      "functional_node": "9B1",
+      "component": {
+        "component_id": "sick-i11-s213-66e42a24",
+        "use_case_id": "uc-1-769ef9d7aa80",
+        "parameter_model": "DeviceType3",
+        "part_number": "i11-S213",
+        "identifier": "i11-S213 V1.0.0",
+        "rack_roles": [
+          "input"
+        ],
+        "library": {
+          "version": "1.0.1",
+          "id": "rack-default-library"
+        },
+        "bound_by": "user"
+      },
+      "parameters": {
+        "mission_time_years": {
+          "value": 20.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "b10d": {
+          "value": 4000000.0,
+          "source": "library",
+          "entry": "auto"
+        },
+        "well_tried": {
+          "value": true,
+          "source": "user",
+          "entry": "user"
+        }
+      }
+    },
+    {
+      "id": "PE",
+      "type": "ground",
+      "IO": "Accessory",
+      "name": "PE",
+      "description": "protective earth",
+      "attributes": {
+        "device_kind": {
+          "value": "ground",
+          "source": "topology",
+          "entry": "parser",
+          "method": "rule:ground"
+        }
+      },
+      "functional_node": "PE"
+    },
+    {
+      "id": "connecteur_f@3:790,590",
+      "type": "connecteur_f",
+      "IO": "Accessory",
+      "name": "connecteur_f@3:790,590",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 3,
+      "functional_node": "connecteur_f@3:790,590"
+    },
+    {
+      "id": "connecteur_f@3:810,590",
+      "type": "connecteur_f",
+      "IO": "Accessory",
+      "name": "connecteur_f@3:810,590",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 3,
+      "functional_node": "connecteur_f@3:810,590"
+    },
+    {
+      "id": "disjonct-m_1f@3:650,370",
+      "type": "disjonct-m_1f",
+      "IO": "Accessory",
+      "name": "disjonct-m_1f@3:650,370",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "protection": {
+          "value": [
+            "circuit_breaker"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 3,
+      "parameters": {
+        "load_current_a": {
+          "value": 10.0,
+          "source": "topology",
+          "entry": "parser",
+          "method": "derive:power_path_load:3H1"
+        }
+      },
+      "functional_node": "disjonct-m_1f@3:650,370"
+    },
+    {
+      "id": "disjonct-m_1f@3:810,370",
+      "type": "disjonct-m_1f",
+      "IO": "Accessory",
+      "name": "disjonct-m_1f@3:810,370",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "circuit_breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "protection": {
+          "value": [
+            "circuit_breaker"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "device_class": {
+          "value": "electromechanical",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "d3_type": {
+          "value": "breaker",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:breaker"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "info:function"
+        }
+      },
+      "page": 3,
+      "functional_node": "disjonct-m_1f@3:810,370"
+    },
+    {
+      "id": "lampe2@16:270,480",
+      "type": "lampe2",
+      "IO": "Accessory",
+      "name": "lampe2@16:270,480",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 16,
+      "functional_node": "lampe2"
+    },
+    {
+      "id": "lampe2@16:350,480",
+      "type": "lampe2",
+      "IO": "Accessory",
+      "name": "lampe2@16:350,480",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 16,
+      "functional_node": "lampe2"
+    },
+    {
+      "id": "lampe2@16:430,480",
+      "type": "lampe2",
+      "IO": "Accessory",
+      "name": "lampe2@16:430,480",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 16,
+      "functional_node": "lampe2"
+    },
+    {
+      "id": "lampe2@17:500,340",
+      "type": "lampe2",
+      "IO": "Accessory",
+      "name": "lampe2@17:500,340",
+      "description": "",
+      "attributes": {
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:default"
+        }
+      },
+      "page": 17,
+      "functional_node": "lampe2"
+    },
+    {
+      "id": "pojistka1p@2:250,550",
+      "type": "pojistka1p",
+      "IO": "Accessory",
+      "name": "pojistka1p@2:250,550",
+      "description": "",
+      "attributes": {
+        "device_kind": {
+          "value": "fuse",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:fuse"
+        },
+        "protection": {
+          "value": [
+            "fuse"
+          ],
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:fuse"
+        },
+        "device_class": {
+          "value": "passive",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:fuse"
+        },
+        "d3_type": {
+          "value": "fuse",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:fuse"
+        },
+        "semantic_role": {
+          "value": "Accessory",
+          "source": "topology",
+          "entry": "parser",
+          "method": "mapping:fuse"
+        }
+      },
+      "page": 2,
+      "functional_node": "pojistka1"
+    }
+  ],
+  "connections": [
+    {
+      "from": "10K1",
+      "to": "10U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N154"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "10K1",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "10U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N154"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "10K2",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "10U1",
+      "to": "10K1",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N155"
+        ]
+      }
+    },
+    {
+      "from": "10U1",
+      "to": "10K2",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N156"
+        ]
+      }
+    },
+    {
+      "from": "10U1",
+      "to": "14U1",
+      "type": "info",
+      "attributes": {},
+      "evidence": {
+        "rule": "net_function:info",
+        "nets": [
+          "N046"
+        ]
+      }
+    },
+    {
+      "from": "11B1.1",
+      "to": "10U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N021"
+        ]
+      }
+    },
+    {
+      "from": "11B1.2",
+      "to": "10U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N022"
+        ]
+      }
+    },
+    {
+      "from": "12K1",
+      "to": "10U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N154"
+        ]
+      }
+    },
+    {
+      "from": "12K1",
+      "to": "12K2",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N057",
+          "N058",
+          "N059"
+        ]
+      }
+    },
+    {
+      "from": "12K1",
+      "to": "4U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "12K1",
+      "to": "6U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N080"
+        ]
+      }
+    },
+    {
+      "from": "12K1",
+      "to": "8U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N086"
+        ]
+      }
+    },
+    {
+      "from": "12K2",
+      "to": "10U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N154"
+        ]
+      }
+    },
+    {
+      "from": "12K2",
+      "to": "3M1",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N057",
+          "N058",
+          "N059"
+        ]
+      }
+    },
+    {
+      "from": "12K2",
+      "to": "4U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "12K2",
+      "to": "6U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N080"
+        ]
+      }
+    },
+    {
+      "from": "12K2",
+      "to": "8U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N086"
+        ]
+      }
+    },
+    {
+      "from": "12K3",
+      "to": "12K4",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N062",
+          "N063",
+          "N064"
+        ]
+      }
+    },
+    {
+      "from": "12K3",
+      "to": "4U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "12K4",
+      "to": "3M2",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N062",
+          "N063",
+          "N064"
+        ]
+      }
+    },
+    {
+      "from": "12K4",
+      "to": "4U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "12K5",
+      "to": "4U1",
+      "type": "info",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "element_function:info",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "12K5",
+      "to": "6U1",
+      "type": "info",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "element_function:info",
+        "nets": [
+          "N080"
+        ]
+      }
+    },
+    {
+      "from": "12K5",
+      "to": "8U1",
+      "type": "info",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "element_function:info",
+        "nets": [
+          "N086"
+        ]
+      }
+    },
+    {
+      "from": "12K6",
+      "to": "3H1",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N044"
+        ]
+      }
+    },
+    {
+      "from": "14B1",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N035"
+        ]
+      }
+    },
+    {
+      "from": "14B2",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N038"
+        ]
+      }
+    },
+    {
+      "from": "14B3",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N034"
+        ]
+      }
+    },
+    {
+      "from": "14B4",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N039"
+        ]
+      }
+    },
+    {
+      "from": "14K1",
+      "to": "13Y1",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "to_motor",
+        "nets": [
+          "N092"
+        ]
+      }
+    },
+    {
+      "from": "14K2",
+      "to": "13Y2",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "to_motor",
+        "nets": [
+          "N076"
+        ]
+      }
+    },
+    {
+      "from": "14K3",
+      "to": "13Y3",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "to_motor",
+        "nets": [
+          "N097"
+        ]
+      }
+    },
+    {
+      "from": "14K4",
+      "to": "13Y4",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "to_motor",
+        "nets": [
+          "N109"
+        ]
+      }
+    },
+    {
+      "from": "14K5",
+      "to": "13Y5",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "to_motor",
+        "nets": [
+          "N070"
+        ]
+      }
+    },
+    {
+      "from": "14K6",
+      "to": "13Y6",
+      "type": "power",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "to_motor",
+        "nets": [
+          "N138"
+        ]
+      }
+    },
+    {
+      "from": "14S1.1",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N125"
+        ]
+      }
+    },
+    {
+      "from": "14S1.2",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N128"
+        ]
+      }
+    },
+    {
+      "from": "14S2",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N023"
+        ]
+      }
+    },
+    {
+      "from": "14S3",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N025"
+        ]
+      }
+    },
+    {
+      "from": "14S4",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N040"
+        ]
+      }
+    },
+    {
+      "from": "14S5",
+      "to": "14U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N036"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "12K3",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N112"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "12K4",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N150"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "12K5",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N050"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "12K6",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N110"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14A1",
+      "type": "control",
+      "attributes": {},
+      "evidence": {
+        "rule": "default",
+        "nets": [
+          "N151"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "14U2",
+      "type": "control",
+      "attributes": {},
+      "evidence": {
+        "rule": "default",
+        "nets": [
+          "N077"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "lampe2@16:270,480",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "default",
+        "nets": [
+          "N032"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "lampe2@16:350,480",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "default",
+        "nets": [
+          "N028"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "lampe2@16:430,480",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "default",
+        "nets": [
+          "N033"
+        ]
+      }
+    },
+    {
+      "from": "14U1",
+      "to": "lampe2@17:500,340",
+      "type": "control",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "default",
+        "nets": [
+          "N012"
+        ]
+      }
+    },
+    {
+      "from": "3F1",
+      "to": "12K1",
+      "type": "power",
+      "attributes": {},
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N057",
+          "N058",
+          "N059"
+        ]
+      }
+    },
+    {
+      "from": "3F1",
+      "to": "14U1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "aux_no_signal",
+        "nets": [
+          "N127"
+        ]
+      }
+    },
+    {
+      "from": "3F2",
+      "to": "12K3",
+      "type": "power",
+      "attributes": {},
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N062",
+          "N063",
+          "N064"
+        ]
+      }
+    },
+    {
+      "from": "3F2",
+      "to": "14U1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "aux_no_signal",
+        "nets": [
+          "N127"
+        ]
+      }
+    },
+    {
+      "from": "3F3",
+      "to": "14U1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "aux_no_signal",
+        "nets": [
+          "N126"
+        ]
+      }
+    },
+    {
+      "from": "3F4",
+      "to": "14U1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "aux_no_signal",
+        "nets": [
+          "N126"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "12K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N112"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "12K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N150"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "12K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N110"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "4K1",
+      "to": "4U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "12K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N112"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "12K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N150"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "12K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N110"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "4K2",
+      "to": "4U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N118"
+        ]
+      }
+    },
+    {
+      "from": "4S1.1",
+      "to": "4U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N116"
+        ]
+      }
+    },
+    {
+      "from": "4S1.2",
+      "to": "4U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N091"
+        ]
+      }
+    },
+    {
+      "from": "4S1.3",
+      "to": "14U1",
+      "type": "info",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "net_function:info",
+        "nets": [
+          "N066"
+        ]
+      }
+    },
+    {
+      "from": "4U1",
+      "to": "14U1",
+      "type": "info",
+      "attributes": {},
+      "evidence": {
+        "rule": "net_function:info",
+        "nets": [
+          "N049"
+        ]
+      }
+    },
+    {
+      "from": "4U1",
+      "to": "4K1",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N119"
+        ]
+      }
+    },
+    {
+      "from": "4U1",
+      "to": "4K2",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N120"
+        ]
+      }
+    },
+    {
+      "from": "5S1.1",
+      "to": "4U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N014"
+        ]
+      }
+    },
+    {
+      "from": "5S1.2",
+      "to": "4U1",
+      "type": "safety_input",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N019"
+        ]
+      }
+    },
+    {
+      "from": "5S1.3",
+      "to": "14U1",
+      "type": "info",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "net_function:info",
+        "nets": [
+          "N026"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "6K1",
+      "to": "6U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N080"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "6K2",
+      "to": "6U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N080"
+        ]
+      }
+    },
+    {
+      "from": "6U1",
+      "to": "14U1",
+      "type": "info",
+      "attributes": {},
+      "evidence": {
+        "rule": "net_function:info",
+        "nets": [
+          "N048"
+        ]
+      }
+    },
+    {
+      "from": "6U1",
+      "to": "6K1",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N081"
+        ]
+      }
+    },
+    {
+      "from": "6U1",
+      "to": "6K2",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N082"
+        ]
+      }
+    },
+    {
+      "from": "7BG1.R.1",
+      "to": "6U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N017"
+        ]
+      }
+    },
+    {
+      "from": "7BG1.R.2",
+      "to": "6U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N018"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "8K1",
+      "to": "8U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N086"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "12K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N029"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "12K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N041"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "14K1",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N144"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "14K2",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N146"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "14K3",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N143"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "14K4",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N145"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "14K5",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N141"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "14K6",
+      "type": "control",
+      "attributes": {
+        "contact": {
+          "value": "NO",
+          "source": "topology",
+          "entry": "parser"
+        },
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "control",
+        "nets": [
+          "N142"
+        ]
+      }
+    },
+    {
+      "from": "8K2",
+      "to": "8U1",
+      "type": "feedback",
+      "attributes": {
+        "contact": {
+          "value": "NC",
+          "source": "topology",
+          "entry": "parser"
+        }
+      },
+      "evidence": {
+        "rule": "chain_feedback",
+        "nets": [
+          "N086"
+        ]
+      }
+    },
+    {
+      "from": "8U1",
+      "to": "14U1",
+      "type": "info",
+      "attributes": {},
+      "evidence": {
+        "rule": "net_function:info",
+        "nets": [
+          "N047"
+        ]
+      }
+    },
+    {
+      "from": "8U1",
+      "to": "8K1",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N087"
+        ]
+      }
+    },
+    {
+      "from": "8U1",
+      "to": "8K2",
+      "type": "safety_output",
+      "attributes": {
+        "to_terminal": {
+          "value": "A1",
+          "source": "topology",
+          "entry": "parser",
+          "method": "terminal:name_or_symbol_text"
+        }
+      },
+      "evidence": {
+        "rule": "safety_output",
+        "nets": [
+          "N088"
+        ]
+      }
+    },
+    {
+      "from": "9B1.1",
+      "to": "8U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N016"
+        ]
+      }
+    },
+    {
+      "from": "9B1.2",
+      "to": "8U1",
+      "type": "safety_input",
+      "attributes": {},
+      "evidence": {
+        "rule": "input_to_safety",
+        "nets": [
+          "N024"
+        ]
+      }
+    },
+    {
+      "from": "PE",
+      "to": "14U1",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "PE",
+      "to": "14U2",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "PE",
+      "to": "2U1",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "PE",
+      "to": "2X1",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "PE",
+      "to": "3M1",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "PE",
+      "to": "3M2",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "PE",
+      "to": "7BG1.S",
+      "type": "protective",
+      "attributes": {},
+      "evidence": {
+        "rule": "ground",
+        "nets": []
+      }
+    },
+    {
+      "from": "disjonct-m_1f@3:650,370",
+      "to": "12K6",
+      "type": "power",
+      "attributes": {},
+      "evidence": {
+        "rule": "power_path",
+        "nets": [
+          "N044"
+        ]
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "6ep1332-1sh71: powtórzone adresy w symbolu — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "6es7_214-1ag31-0xb0__p5: wiersz y=61: dopasowanie niejednoznaczne — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "6es7234-4he32-0xb0: wiersz y=-10: dopasowanie niejednoznaczne — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "6es7214-1bg40-0xb0__p5: wiersz y=61: dopasowanie niejednoznaczne — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "6es7_214-1ag31-0xb0__p1: powtórzone adresy w symbolu — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "A3_s71200_cpu_1214_ac_de_rel: kolumna x=130: dopasowanie niejednoznaczne — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "A3_s71200_cpu_1214_ac_de_rel: powtórzone adresy w symbolu — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "s7-1200-cpu-1215-dc-dc-rly: powtórzone adresy w symbolu — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "6es7_215-1hg40-0xb0: wiersz y=-40: dopasowanie niejednoznaczne — adresy pominięte"
+    },
+    {
+      "code": "terminal_address_ambiguous",
+      "detail": "regulateur: powtórzone adresy w symbolu — adresy pominięte"
+    },
+    {
+      "code": "duplicate_element",
+      "page": 2,
+      "detail": "2× en_60617_02_15_01 w (240,160)",
+      "elements": [
+        "{553904a9-2f45-465e-846b-85aae326be34}",
+        "{7991a6ba-e158-413b-a6ae-df0651aa6eb5}"
+      ]
+    },
+    {
+      "code": "graphic_line",
+      "page": 16,
+      "detail": "linia graficzna (280.0, 410.0)→(440.0, 410.0) (nie jest przewodem)",
+      "terminals": []
+    },
+    {
+      "code": "unlinked_report",
+      "page": 2,
+      "detail": "strzałka 24V5 bez pary",
+      "element": "{6e692ae1-53b9-4b7e-8654-0bec37857f54}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 3,
+      "detail": "strzałka L1 bez pary",
+      "element": "{a0ecc229-6b17-4e6c-9670-839c4b8834fd}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 3,
+      "detail": "strzałka N bez pary",
+      "element": "{eb805e3e-2426-4acd-9ef7-1d815c901fda}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 3,
+      "detail": "strzałka L2 bez pary",
+      "element": "{d736ea1a-85c2-43f5-86af-28caac8e3d9f}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 3,
+      "detail": "strzałka L3 bez pary",
+      "element": "{16b0e958-6580-4d09-980c-0fcc363e8b3b}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 10,
+      "detail": "strzałka {9f231e29 bez pary",
+      "element": "{9f231e29-cdb3-467b-8eb2-7fbccd66c0e4}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 18,
+      "detail": "strzałka {c56d9b33 bez pary",
+      "element": "{c56d9b33-ad03-46f2-a4ce-01cb79a307fd}"
+    },
+    {
+      "code": "unlinked_report",
+      "page": 19,
+      "detail": "strzałka {808c32b9 bez pary",
+      "element": "{808c32b9-5f12-4337-80ec-259b9e17905e}"
+    },
+    {
+      "code": "element_without_label",
+      "page": 2,
+      "detail": "pojistka1p@2:250,550"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 3,
+      "detail": "? (connecteur_f) — reguła domyślna"
+    },
+    {
+      "code": "element_without_label",
+      "page": 3,
+      "detail": "connecteur_f@3:810,590"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 3,
+      "detail": "? (connecteur_f) — reguła domyślna"
+    },
+    {
+      "code": "element_without_label",
+      "page": 3,
+      "detail": "connecteur_f@3:790,590"
+    },
+    {
+      "code": "element_without_label",
+      "page": 3,
+      "detail": "disjonct-m_1f@3:810,370"
+    },
+    {
+      "code": "element_without_label",
+      "page": 3,
+      "detail": "disjonct-m_1f@3:650,370"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 14,
+      "detail": "14U2 (ktp700-2) — reguła domyślna"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 15,
+      "detail": "14A1 (analog_sensor) — reguła domyślna"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 16,
+      "detail": "? (lampe2) — reguła domyślna"
+    },
+    {
+      "code": "element_without_label",
+      "page": 16,
+      "detail": "lampe2@16:350,480"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 16,
+      "detail": "? (lampe2) — reguła domyślna"
+    },
+    {
+      "code": "element_without_label",
+      "page": 16,
+      "detail": "lampe2@16:430,480"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 16,
+      "detail": "? (lampe2) — reguła domyślna"
+    },
+    {
+      "code": "element_without_label",
+      "page": 16,
+      "detail": "lampe2@16:270,480"
+    },
+    {
+      "code": "unmapped_type",
+      "page": 17,
+      "detail": "? (lampe2) — reguła domyślna"
+    },
+    {
+      "code": "element_without_label",
+      "page": 17,
+      "detail": "lampe2@17:500,340"
+    },
+    {
+      "code": "potential_from_report_label",
+      "detail": "sieć N001: polaryzacja 'source' z etykiety strzałki 24V1"
+    },
+    {
+      "code": "potential_from_report_label",
+      "detail": "sieć N002: polaryzacja 'sink' z etykiety strzałki 24N1"
+    },
+    {
+      "code": "device_in_parts",
+      "detail": "14U1: 7 części ['-', 'a', 'a', 'a', 'b', 'b', 'b'], arkusze [14, 15, 16, 17, 18, 19], typy ['6es7_214-1ag31-0xb0__p2', '6es7_214-1ag31-0xb0__p4', '6es7_214-1ag40-0xb0__p4', '6es7_221-bh32-0xb0-2', '6es7_223-1bh32-0xb0__p1', '6es7_223-1bh32-0xb0__p2', 's7-1200-cpu-1214-dc-dc-dc'], role ['Logic']"
+    },
+    {
+      "code": "edge_type_default",
+      "detail": "14U1 -> 14U2"
+    },
+    {
+      "code": "edge_type_default",
+      "detail": "14U1 -> 14A1"
+    },
+    {
+      "code": "edge_type_default",
+      "detail": "14U1 -> lampe2@16:350,480"
+    },
+    {
+      "code": "edge_type_default",
+      "detail": "14U1 -> lampe2@16:270,480"
+    },
+    {
+      "code": "edge_type_default",
+      "detail": "14U1 -> lampe2@16:430,480"
+    },
+    {
+      "code": "edge_type_default",
+      "detail": "14U1 -> lampe2@17:500,340"
+    },
+    {
+      "code": "standard_logic_in_channel",
+      "detail": "14U1: sterownik standardowy (nie F) na ścieżce od wejścia bezpieczeństwa"
+    }
+  ]
+}

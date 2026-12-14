@@ -1,0 +1,6163 @@
+{
+ "created": "2026-12-10T12:26:32",
+ "seed": 1,
+ "analysis": "TestSchematics01_electric1",
+ "netlist": "netlists\\TestSchematics01.json",
+ "domain": "iso13849",
+ "catalogue": "C:\\Users\\micha\\OneDrive\\02_PolitechnikaPoznańska\\perludium_25\\schematicAnalysis\\.venv\\Scripts\\tools\\perturbations.json",
+ "catalogue_section": "iso13849",
+ "functions": {
+  "11B1-13Y1": {
+   "input": "11B1",
+   "output": "13Y1",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "13Y1",
+    "14K1"
+   ]
+  },
+  "11B1-13Y2": {
+   "input": "11B1",
+   "output": "13Y2",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "13Y2",
+    "14K2"
+   ]
+  },
+  "11B1-13Y3": {
+   "input": "11B1",
+   "output": "13Y3",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "13Y3",
+    "14K3"
+   ]
+  },
+  "11B1-13Y4": {
+   "input": "11B1",
+   "output": "13Y4",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "13Y4",
+    "14K4"
+   ]
+  },
+  "11B1-13Y5": {
+   "input": "11B1",
+   "output": "13Y5",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "13Y5",
+    "14K5"
+   ]
+  },
+  "11B1-13Y6": {
+   "input": "11B1",
+   "output": "13Y6",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "13Y6",
+    "14K6"
+   ]
+  },
+  "11B1-3M1": {
+   "input": "11B1",
+   "output": "3M1",
+   "path_elements": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "12K1",
+    "12K2",
+    "3M1"
+   ]
+  },
+  "4S1-13Y1": {
+   "input": "4S1",
+   "output": "13Y1",
+   "path_elements": [
+    "13Y1",
+    "14K1",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-13Y2": {
+   "input": "4S1",
+   "output": "13Y2",
+   "path_elements": [
+    "13Y2",
+    "14K2",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-13Y3": {
+   "input": "4S1",
+   "output": "13Y3",
+   "path_elements": [
+    "13Y3",
+    "14K3",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-13Y4": {
+   "input": "4S1",
+   "output": "13Y4",
+   "path_elements": [
+    "13Y4",
+    "14K4",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-13Y5": {
+   "input": "4S1",
+   "output": "13Y5",
+   "path_elements": [
+    "13Y5",
+    "14K5",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-13Y6": {
+   "input": "4S1",
+   "output": "13Y6",
+   "path_elements": [
+    "13Y6",
+    "14K6",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-3H1": {
+   "input": "4S1",
+   "output": "3H1",
+   "path_elements": [
+    "12K6",
+    "3H1",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-3M1": {
+   "input": "4S1",
+   "output": "3M1",
+   "path_elements": [
+    "12K1",
+    "12K2",
+    "3M1",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "4S1-3M2": {
+   "input": "4S1",
+   "output": "3M2",
+   "path_elements": [
+    "12K3",
+    "12K4",
+    "3M2",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1"
+   ]
+  },
+  "5S1-13Y1": {
+   "input": "5S1",
+   "output": "13Y1",
+   "path_elements": [
+    "13Y1",
+    "14K1",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-13Y2": {
+   "input": "5S1",
+   "output": "13Y2",
+   "path_elements": [
+    "13Y2",
+    "14K2",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-13Y3": {
+   "input": "5S1",
+   "output": "13Y3",
+   "path_elements": [
+    "13Y3",
+    "14K3",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-13Y4": {
+   "input": "5S1",
+   "output": "13Y4",
+   "path_elements": [
+    "13Y4",
+    "14K4",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-13Y5": {
+   "input": "5S1",
+   "output": "13Y5",
+   "path_elements": [
+    "13Y5",
+    "14K5",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-13Y6": {
+   "input": "5S1",
+   "output": "13Y6",
+   "path_elements": [
+    "13Y6",
+    "14K6",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-3H1": {
+   "input": "5S1",
+   "output": "3H1",
+   "path_elements": [
+    "12K6",
+    "3H1",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-3M1": {
+   "input": "5S1",
+   "output": "3M1",
+   "path_elements": [
+    "12K1",
+    "12K2",
+    "3M1",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "5S1-3M2": {
+   "input": "5S1",
+   "output": "3M2",
+   "path_elements": [
+    "12K3",
+    "12K4",
+    "3M2",
+    "4K1",
+    "4K2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ]
+  },
+  "7BG1-13Y1": {
+   "input": "7BG1",
+   "output": "13Y1",
+   "path_elements": [
+    "13Y1",
+    "14K1",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "7BG1-13Y2": {
+   "input": "7BG1",
+   "output": "13Y2",
+   "path_elements": [
+    "13Y2",
+    "14K2",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "7BG1-13Y3": {
+   "input": "7BG1",
+   "output": "13Y3",
+   "path_elements": [
+    "13Y3",
+    "14K3",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "7BG1-13Y4": {
+   "input": "7BG1",
+   "output": "13Y4",
+   "path_elements": [
+    "13Y4",
+    "14K4",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "7BG1-13Y5": {
+   "input": "7BG1",
+   "output": "13Y5",
+   "path_elements": [
+    "13Y5",
+    "14K5",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "7BG1-13Y6": {
+   "input": "7BG1",
+   "output": "13Y6",
+   "path_elements": [
+    "13Y6",
+    "14K6",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "7BG1-3M1": {
+   "input": "7BG1",
+   "output": "3M1",
+   "path_elements": [
+    "12K1",
+    "12K2",
+    "3M1",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ]
+  },
+  "9B1-13Y1": {
+   "input": "9B1",
+   "output": "13Y1",
+   "path_elements": [
+    "13Y1",
+    "14K1",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  },
+  "9B1-13Y2": {
+   "input": "9B1",
+   "output": "13Y2",
+   "path_elements": [
+    "13Y2",
+    "14K2",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  },
+  "9B1-13Y3": {
+   "input": "9B1",
+   "output": "13Y3",
+   "path_elements": [
+    "13Y3",
+    "14K3",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  },
+  "9B1-13Y4": {
+   "input": "9B1",
+   "output": "13Y4",
+   "path_elements": [
+    "13Y4",
+    "14K4",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  },
+  "9B1-13Y5": {
+   "input": "9B1",
+   "output": "13Y5",
+   "path_elements": [
+    "13Y5",
+    "14K5",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  },
+  "9B1-13Y6": {
+   "input": "9B1",
+   "output": "13Y6",
+   "path_elements": [
+    "13Y6",
+    "14K6",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  },
+  "9B1-3M1": {
+   "input": "9B1",
+   "output": "3M1",
+   "path_elements": [
+    "12K1",
+    "12K2",
+    "3M1",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ]
+  }
+ },
+ "protected_elements": [
+  "11B1.1",
+  "11B1.2",
+  "13Y1",
+  "13Y2",
+  "13Y3",
+  "13Y4",
+  "13Y5",
+  "13Y6",
+  "3H1",
+  "3M1",
+  "3M2",
+  "4S1.1",
+  "4S1.2",
+  "4S1.3",
+  "5S1.1",
+  "5S1.2",
+  "5S1.3",
+  "7BG1.R.1",
+  "7BG1.R.2",
+  "7BG1.S",
+  "9B1.1",
+  "9B1.2"
+ ],
+ "intermediate_elements": [
+  "10K1",
+  "10K2",
+  "10U1",
+  "12K1",
+  "12K2",
+  "12K3",
+  "12K4",
+  "12K6",
+  "14K1",
+  "14K2",
+  "14K3",
+  "14K4",
+  "14K5",
+  "14K6",
+  "4K1",
+  "4K2",
+  "4U1",
+  "6K1",
+  "6K2",
+  "6U1",
+  "8K1",
+  "8K2",
+  "8U1"
+ ],
+ "variants": [
+  {
+   "id": "v0001_shuffle_order",
+   "kind": "shuffle_order",
+   "relation": "equal",
+   "change": "order of elements and connections shuffled",
+   "elements": [],
+   "connections": [],
+   "touched": [],
+   "affected_functions": []
+  },
+  {
+   "id": "v0002_shuffle_order",
+   "kind": "shuffle_order",
+   "relation": "equal",
+   "change": "order of elements and connections shuffled",
+   "elements": [],
+   "connections": [],
+   "touched": [],
+   "affected_functions": []
+  },
+  {
+   "id": "v0003_shuffle_order",
+   "kind": "shuffle_order",
+   "relation": "equal",
+   "change": "order of elements and connections shuffled",
+   "elements": [],
+   "connections": [],
+   "touched": [],
+   "affected_functions": []
+  },
+  {
+   "id": "v0004_shuffle_order",
+   "kind": "shuffle_order",
+   "relation": "equal",
+   "change": "order of elements and connections shuffled",
+   "elements": [],
+   "connections": [],
+   "touched": [],
+   "affected_functions": []
+  },
+  {
+   "id": "v0005_shuffle_order",
+   "kind": "shuffle_order",
+   "relation": "equal",
+   "change": "order of elements and connections shuffled",
+   "elements": [],
+   "connections": [],
+   "touched": [],
+   "affected_functions": []
+  },
+  {
+   "id": "v0006_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 8U1 renamed 8U1_r (1 elements)",
+   "elements": [
+    "8U1"
+   ],
+   "connections": [],
+   "touched": [
+    "8U1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0007_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 14K1 renamed 14K1_r (1 elements)",
+   "elements": [
+    "14K1"
+   ],
+   "connections": [],
+   "touched": [
+    "14K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "4S1-13Y1",
+    "5S1-13Y1",
+    "7BG1-13Y1",
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0008_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 4K1 renamed 4K1_r (1 elements)",
+   "elements": [
+    "4K1"
+   ],
+   "connections": [],
+   "touched": [
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0009_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 14K4 renamed 14K4_r (1 elements)",
+   "elements": [
+    "14K4"
+   ],
+   "connections": [],
+   "touched": [
+    "14K4"
+   ],
+   "affected_functions": [
+    "11B1-13Y4",
+    "4S1-13Y4",
+    "5S1-13Y4",
+    "7BG1-13Y4",
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0010_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 6K2 renamed 6K2_r (1 elements)",
+   "elements": [
+    "6K2"
+   ],
+   "connections": [],
+   "touched": [
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0011_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 12K4 renamed 12K4_r (1 elements)",
+   "elements": [
+    "12K4"
+   ],
+   "connections": [],
+   "touched": [
+    "12K4"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0012_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 8K1 renamed 8K1_r (1 elements)",
+   "elements": [
+    "8K1"
+   ],
+   "connections": [],
+   "touched": [
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0013_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 4U1 renamed 4U1_r (1 elements)",
+   "elements": [
+    "4U1"
+   ],
+   "connections": [],
+   "touched": [
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0014_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 4K2 renamed 4K2_r (1 elements)",
+   "elements": [
+    "4K2"
+   ],
+   "connections": [],
+   "touched": [
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0015_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 12K6 renamed 12K6_r (1 elements)",
+   "elements": [
+    "12K6"
+   ],
+   "connections": [],
+   "touched": [
+    "12K6"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0016_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 10K2 renamed 10K2_r (1 elements)",
+   "elements": [
+    "10K2"
+   ],
+   "connections": [],
+   "touched": [
+    "10K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0017_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 10U1 renamed 10U1_r (1 elements)",
+   "elements": [
+    "10U1"
+   ],
+   "connections": [],
+   "touched": [
+    "10U1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0018_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 12K2 renamed 12K2_r (1 elements)",
+   "elements": [
+    "12K2"
+   ],
+   "connections": [],
+   "touched": [
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0019_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 14K2 renamed 14K2_r (1 elements)",
+   "elements": [
+    "14K2"
+   ],
+   "connections": [],
+   "touched": [
+    "14K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y2",
+    "4S1-13Y2",
+    "5S1-13Y2",
+    "7BG1-13Y2",
+    "9B1-13Y2"
+   ]
+  },
+  {
+   "id": "v0020_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 12K3 renamed 12K3_r (1 elements)",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [],
+   "touched": [
+    "12K3"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0021_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 14K5 renamed 14K5_r (1 elements)",
+   "elements": [
+    "14K5"
+   ],
+   "connections": [],
+   "touched": [
+    "14K5"
+   ],
+   "affected_functions": [
+    "11B1-13Y5",
+    "4S1-13Y5",
+    "5S1-13Y5",
+    "7BG1-13Y5",
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0022_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 6U1 renamed 6U1_r (1 elements)",
+   "elements": [
+    "6U1"
+   ],
+   "connections": [],
+   "touched": [
+    "6U1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0023_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 10K1 renamed 10K1_r (1 elements)",
+   "elements": [
+    "10K1"
+   ],
+   "connections": [],
+   "touched": [
+    "10K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0024_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 12K1 renamed 12K1_r (1 elements)",
+   "elements": [
+    "12K1"
+   ],
+   "connections": [],
+   "touched": [
+    "12K1"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0025_rename_element",
+   "kind": "rename_element",
+   "relation": "equal",
+   "change": "node 6K1 renamed 6K1_r (1 elements)",
+   "elements": [
+    "6K1"
+   ],
+   "connections": [],
+   "touched": [
+    "6K1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0026_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 12K1 -> 4K1 added",
+   "elements": [],
+   "connections": [
+    [
+     "12K1",
+     "4K1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-3M1",
+    "5S1-3M1"
+   ]
+  },
+  {
+   "id": "v0027_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 14K4 -> 12K2 added",
+   "elements": [],
+   "connections": [
+    [
+     "14K4",
+     "12K2",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "14K4"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0028_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 6K2 -> 10U1 added",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "10U1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "10U1",
+    "6K2"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0029_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 8U1 -> 12K4 added",
+   "elements": [],
+   "connections": [
+    [
+     "8U1",
+     "12K4",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K4",
+    "8U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0030_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 10U1 -> 12K6 added",
+   "elements": [],
+   "connections": [
+    [
+     "10U1",
+     "12K6",
+     "info"
+    ]
+   ],
+   "touched": [
+    "10U1",
+    "12K6"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0031_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 14K2 -> 14K1 added",
+   "elements": [],
+   "connections": [
+    [
+     "14K2",
+     "14K1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "14K1",
+    "14K2"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0032_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 4K2 -> 12K4 added",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "12K4",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K4",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0033_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 6K1 -> 10K2 added",
+   "elements": [],
+   "connections": [
+    [
+     "6K1",
+     "10K2",
+     "info"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "6K1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0034_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 12K2 -> 14K3 added",
+   "elements": [],
+   "connections": [
+    [
+     "12K2",
+     "14K3",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "14K3"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0035_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 6U1 -> 6K1 added",
+   "elements": [],
+   "connections": [
+    [
+     "6U1",
+     "6K1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "6K1",
+    "6U1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0036_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 10K1 -> 10U1 added",
+   "elements": [],
+   "connections": [
+    [
+     "10K1",
+     "10U1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10U1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0037_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 10U1 -> 12K1 added",
+   "elements": [],
+   "connections": [
+    [
+     "10U1",
+     "12K1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "10U1",
+    "12K1"
+   ],
+   "affected_functions": [
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0038_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 14K3 -> 12K2 added",
+   "elements": [],
+   "connections": [
+    [
+     "14K3",
+     "12K2",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "14K3"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0039_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 4K1 -> 14K6 added",
+   "elements": [],
+   "connections": [
+    [
+     "4K1",
+     "14K6",
+     "info"
+    ]
+   ],
+   "touched": [
+    "14K6",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y6",
+    "5S1-13Y6"
+   ]
+  },
+  {
+   "id": "v0040_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 8U1 -> 6K2 added",
+   "elements": [],
+   "connections": [
+    [
+     "8U1",
+     "6K2",
+     "info"
+    ]
+   ],
+   "touched": [
+    "6K2",
+    "8U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0041_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 10K2 -> 12K4 added",
+   "elements": [],
+   "connections": [
+    [
+     "10K2",
+     "12K4",
+     "info"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "12K4"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0042_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 14K6 -> 12K2 added",
+   "elements": [],
+   "connections": [
+    [
+     "14K6",
+     "12K2",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "14K6"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0043_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 12K3 -> 14K1 added",
+   "elements": [],
+   "connections": [
+    [
+     "12K3",
+     "14K1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "14K1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0044_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 14K5 -> 8K1 added",
+   "elements": [],
+   "connections": [
+    [
+     "14K5",
+     "8K1",
+     "info"
+    ]
+   ],
+   "touched": [
+    "14K5",
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0045_add_info_connection",
+   "kind": "add_info_connection",
+   "relation": "equal",
+   "change": "info connection 14K3 -> 12K3 added",
+   "elements": [],
+   "connections": [
+    [
+     "14K3",
+     "12K3",
+     "info"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "14K3"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0046_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 4K2 -> 12K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-3M1",
+    "5S1-3M1"
+   ]
+  },
+  {
+   "id": "v0047_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 10K1 -> 14K5 removed",
+   "elements": [],
+   "connections": [
+    [
+     "10K1",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "14K5"
+   ],
+   "affected_functions": [
+    "11B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0048_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 8K2 -> 14K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "8K2",
+     "14K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0049_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 10K2 -> 14K5 removed",
+   "elements": [],
+   "connections": [
+    [
+     "10K2",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "14K5"
+   ],
+   "affected_functions": [
+    "11B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0050_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "safety_output connection 6U1 -> 6K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "6U1",
+     "6K1",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "6K1",
+    "6U1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0051_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "safety_output connection 8U1 -> 8K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "8U1",
+     "8K1",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "8K1",
+    "8U1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0052_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "safety_output connection 4U1 -> 4K2 removed",
+   "elements": [],
+   "connections": [
+    [
+     "4U1",
+     "4K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "4K2",
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0053_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "safety_output connection 8U1 -> 8K2 removed",
+   "elements": [],
+   "connections": [
+    [
+     "8U1",
+     "8K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "8K2",
+    "8U1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0054_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "safety_output connection 10U1 -> 10K2 removed",
+   "elements": [],
+   "connections": [
+    [
+     "10U1",
+     "10K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "10U1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0055_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 4K1 -> 12K4 removed",
+   "elements": [],
+   "connections": [
+    [
+     "4K1",
+     "12K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K4",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0056_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 4K1 -> 14K2 removed",
+   "elements": [],
+   "connections": [
+    [
+     "4K1",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y2",
+    "5S1-13Y2"
+   ]
+  },
+  {
+   "id": "v0057_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 14U1 -> 14K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "14U1",
+     "14K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K1",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0058_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K3 removed",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K3",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y3"
+   ]
+  },
+  {
+   "id": "v0059_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 10K1 -> 14K6 removed",
+   "elements": [],
+   "connections": [
+    [
+     "10K1",
+     "14K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "14K6"
+   ],
+   "affected_functions": [
+    "11B1-13Y6"
+   ]
+  },
+  {
+   "id": "v0060_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "power connection 3F2 -> 12K3 removed",
+   "elements": [],
+   "connections": [
+    [
+     "3F2",
+     "12K3",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "3F2"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0061_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 10K2 -> 14K4 removed",
+   "elements": [],
+   "connections": [
+    [
+     "10K2",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "14K4"
+   ],
+   "affected_functions": [
+    "11B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0062_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 6K1 -> 14K2 removed",
+   "elements": [],
+   "connections": [
+    [
+     "6K1",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "6K1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y2"
+   ]
+  },
+  {
+   "id": "v0063_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 14U1 -> 12K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "14U1",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0064_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K5 removed",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K5",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y5"
+   ]
+  },
+  {
+   "id": "v0065_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 4K2 -> 12K6 removed",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "12K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K6",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0066_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 8K1 -> 14K6 removed",
+   "elements": [],
+   "connections": [
+    [
+     "8K1",
+     "14K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K6",
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y6"
+   ]
+  },
+  {
+   "id": "v0067_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 8K1 -> 14K4 removed",
+   "elements": [],
+   "connections": [
+    [
+     "8K1",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K4",
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0068_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 6K1 -> 14K6 removed",
+   "elements": [],
+   "connections": [
+    [
+     "6K1",
+     "14K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K6",
+    "6K1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y6"
+   ]
+  },
+  {
+   "id": "v0069_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "power connection 12K3 -> 12K4 removed",
+   "elements": [],
+   "connections": [
+    [
+     "12K3",
+     "12K4",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "12K4"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0070_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 8K1 -> 14K5 removed",
+   "elements": [],
+   "connections": [
+    [
+     "8K1",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K5",
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0071_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "power connection 12K1 -> 12K2 removed",
+   "elements": [],
+   "connections": [
+    [
+     "12K1",
+     "12K2",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0072_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 14U1 -> 14K4 removed",
+   "elements": [],
+   "connections": [
+    [
+     "14U1",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K4",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0073_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K1",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1"
+   ]
+  },
+  {
+   "id": "v0074_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "control connection 4K1 -> 12K6 removed",
+   "elements": [],
+   "connections": [
+    [
+     "4K1",
+     "12K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K6",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0075_remove_connection",
+   "kind": "remove_connection",
+   "relation": "not_better",
+   "change": "power connection 3F1 -> 12K1 removed",
+   "elements": [],
+   "connections": [
+    [
+     "3F1",
+     "12K1",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "3F1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0076_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 12K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0077_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "power connection 3F2 -> 12K3 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "3F2",
+     "12K3",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "3F2"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0078_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 4K2 -> 14K6 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "14K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K6",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-13Y6",
+    "5S1-13Y6"
+   ]
+  },
+  {
+   "id": "v0079_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K5 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K5",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y5"
+   ]
+  },
+  {
+   "id": "v0080_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 4K1 -> 12K6 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "4K1",
+     "12K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K6",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0081_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K1 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K1",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1"
+   ]
+  },
+  {
+   "id": "v0082_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 8K2 -> 14K3 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "8K2",
+     "14K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K3",
+    "8K2"
+   ],
+   "affected_functions": [
+    "9B1-13Y3"
+   ]
+  },
+  {
+   "id": "v0083_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 8K1 -> 12K1 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "8K1",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0084_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 14U1 -> 14K3 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "14U1",
+     "14K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K3",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0085_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 8K2 -> 14K4 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "8K2",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K4",
+    "8K2"
+   ],
+   "affected_functions": [
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0086_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 4K2 -> 12K3 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "12K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0087_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K3 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K3",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y3"
+   ]
+  },
+  {
+   "id": "v0088_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 10K2 -> 14K4 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "10K2",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "14K4"
+   ],
+   "affected_functions": [
+    "11B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0089_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 10K1 -> 12K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "10K1",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0090_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 4K2 -> 14K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-13Y2",
+    "5S1-13Y2"
+   ]
+  },
+  {
+   "id": "v0091_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 4K1 -> 14K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "4K1",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y2",
+    "5S1-13Y2"
+   ]
+  },
+  {
+   "id": "v0092_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 10K2 -> 12K1 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "10K2",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "12K1"
+   ],
+   "affected_functions": [
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0093_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 8K2 -> 12K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "8K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "8K2"
+   ],
+   "affected_functions": [
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0094_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 6K2 -> 14K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "6K2",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y2"
+   ]
+  },
+  {
+   "id": "v0095_retype_to_info",
+   "kind": "retype_to_info",
+   "relation": "not_better",
+   "change": "control connection 4K2 -> 12K2 marked info",
+   "elements": [],
+   "connections": [
+    [
+     "4K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-3M1",
+    "5S1-3M1"
+   ]
+  },
+  {
+   "id": "v0096_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 12K1 removed with 15 connections",
+   "elements": [
+    "12K1"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "10K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "12K1",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "12K1",
+     "12K2",
+     "power"
+    ],
+    [
+     "12K1",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "12K1",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "12K1",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "14U1",
+     "12K1",
+     "control"
+    ],
+    [
+     "3F1",
+     "12K1",
+     "power"
+    ],
+    [
+     "4K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "6K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "6K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "8K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "8K2",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "12K1",
+    "12K2",
+    "14U1",
+    "3F1",
+    "4K1",
+    "4K2",
+    "4U1",
+    "6K1",
+    "6K2",
+    "6U1",
+    "8K1",
+    "8K2",
+    "8U1"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0097_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 14K1 removed with 10 connections",
+   "elements": [
+    "14K1"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "14K1",
+     "13Y1",
+     "power"
+    ],
+    [
+     "14U1",
+     "14K1",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "13Y1",
+    "14K1",
+    "14U1",
+    "4K1",
+    "4K2",
+    "6K1",
+    "6K2",
+    "8K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "4S1-13Y1",
+    "5S1-13Y1",
+    "7BG1-13Y1",
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0098_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 6K2 removed with 10 connections",
+   "elements": [
+    "6K2"
+   ],
+   "connections": [
+    [
+     "6K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "6K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "6K2",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "6U1",
+     "6K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6",
+    "6K2",
+    "6U1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0099_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 14K3 removed with 10 connections",
+   "elements": [
+    "14K3"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "14K3",
+     "13Y3",
+     "power"
+    ],
+    [
+     "14U1",
+     "14K3",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "13Y3",
+    "14K3",
+    "14U1",
+    "4K1",
+    "4K2",
+    "6K1",
+    "6K2",
+    "8K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y3",
+    "4S1-13Y3",
+    "5S1-13Y3",
+    "7BG1-13Y3",
+    "9B1-13Y3"
+   ]
+  },
+  {
+   "id": "v0100_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 14K4 removed with 10 connections",
+   "elements": [
+    "14K4"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "14K4",
+     "13Y4",
+     "power"
+    ],
+    [
+     "14U1",
+     "14K4",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "13Y4",
+    "14K4",
+    "14U1",
+    "4K1",
+    "4K2",
+    "6K1",
+    "6K2",
+    "8K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y4",
+    "4S1-13Y4",
+    "5S1-13Y4",
+    "7BG1-13Y4",
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0101_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 14K2 removed with 10 connections",
+   "elements": [
+    "14K2"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "14K2",
+     "13Y2",
+     "power"
+    ],
+    [
+     "14U1",
+     "14K2",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "13Y2",
+    "14K2",
+    "14U1",
+    "4K1",
+    "4K2",
+    "6K1",
+    "6K2",
+    "8K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y2",
+    "4S1-13Y2",
+    "5S1-13Y2",
+    "7BG1-13Y2",
+    "9B1-13Y2"
+   ]
+  },
+  {
+   "id": "v0102_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 6U1 removed with 10 connections",
+   "elements": [
+    "6U1"
+   ],
+   "connections": [
+    [
+     "12K1",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "12K5",
+     "6U1",
+     "info"
+    ],
+    [
+     "6K1",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "6K2",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "6U1",
+     "14U1",
+     "info"
+    ],
+    [
+     "6U1",
+     "6K1",
+     "safety_output"
+    ],
+    [
+     "6U1",
+     "6K2",
+     "safety_output"
+    ],
+    [
+     "7BG1.R.1",
+     "6U1",
+     "safety_input"
+    ],
+    [
+     "7BG1.R.2",
+     "6U1",
+     "safety_input"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "12K5",
+    "14U1",
+    "6K1",
+    "6K2",
+    "6U1",
+    "7BG1.R.1",
+    "7BG1.R.2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0103_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 12K3 removed with 6 connections",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [
+    [
+     "12K3",
+     "12K4",
+     "power"
+    ],
+    [
+     "12K3",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "14U1",
+     "12K3",
+     "control"
+    ],
+    [
+     "3F2",
+     "12K3",
+     "power"
+    ],
+    [
+     "4K1",
+     "12K3",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "12K4",
+    "14U1",
+    "3F2",
+    "4K1",
+    "4K2",
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0104_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 10U1 removed with 9 connections",
+   "elements": [
+    "10U1"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "10K2",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "10U1",
+     "10K1",
+     "safety_output"
+    ],
+    [
+     "10U1",
+     "10K2",
+     "safety_output"
+    ],
+    [
+     "10U1",
+     "14U1",
+     "info"
+    ],
+    [
+     "11B1.1",
+     "10U1",
+     "safety_input"
+    ],
+    [
+     "11B1.2",
+     "10U1",
+     "safety_input"
+    ],
+    [
+     "12K1",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "10U1",
+     "feedback"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "11B1.1",
+    "11B1.2",
+    "12K1",
+    "12K2",
+    "14U1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0105_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 12K6 removed with 5 connections",
+   "elements": [
+    "12K6"
+   ],
+   "connections": [
+    [
+     "12K6",
+     "3H1",
+     "power"
+    ],
+    [
+     "14U1",
+     "12K6",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K6",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K6",
+     "control"
+    ],
+    [
+     "disjonct-m_1f@3:650,370",
+     "12K6",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K6",
+    "14U1",
+    "3H1",
+    "4K1",
+    "4K2",
+    "disjonct-m_1f@3:650,370"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0106_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 12K4 removed with 6 connections",
+   "elements": [
+    "12K4"
+   ],
+   "connections": [
+    [
+     "12K3",
+     "12K4",
+     "power"
+    ],
+    [
+     "12K4",
+     "3M2",
+     "power"
+    ],
+    [
+     "12K4",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "14U1",
+     "12K4",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K4",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "12K4",
+    "14U1",
+    "3M2",
+    "4K1",
+    "4K2",
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0107_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 4K2 removed with 13 connections",
+   "elements": [
+    "4K2"
+   ],
+   "connections": [
+    [
+     "4K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K3",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K4",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K6",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "4K2",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "4U1",
+     "4K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "12K3",
+    "12K4",
+    "12K6",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6",
+    "4K2",
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0108_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 8K1 removed with 10 connections",
+   "elements": [
+    "8K1"
+   ],
+   "connections": [
+    [
+     "8K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "8K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "8K1",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "8U1",
+     "8K1",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6",
+    "8K1",
+    "8U1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0109_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 8U1 removed with 10 connections",
+   "elements": [
+    "8U1"
+   ],
+   "connections": [
+    [
+     "12K1",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "12K5",
+     "8U1",
+     "info"
+    ],
+    [
+     "8K1",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "8K2",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "8U1",
+     "14U1",
+     "info"
+    ],
+    [
+     "8U1",
+     "8K1",
+     "safety_output"
+    ],
+    [
+     "8U1",
+     "8K2",
+     "safety_output"
+    ],
+    [
+     "9B1.1",
+     "8U1",
+     "safety_input"
+    ],
+    [
+     "9B1.2",
+     "8U1",
+     "safety_input"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "12K5",
+    "14U1",
+    "8K1",
+    "8K2",
+    "8U1",
+    "9B1.1",
+    "9B1.2"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0110_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 10K1 removed with 10 connections",
+   "elements": [
+    "10K1"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "10K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "10K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "10K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "10K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "10K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "10K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "10K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "10K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "10U1",
+     "10K1",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10U1",
+    "12K1",
+    "12K2",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0111_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 14K5 removed with 10 connections",
+   "elements": [
+    "14K5"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "14K5",
+     "13Y5",
+     "power"
+    ],
+    [
+     "14U1",
+     "14K5",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "13Y5",
+    "14K5",
+    "14U1",
+    "4K1",
+    "4K2",
+    "6K1",
+    "6K2",
+    "8K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y5",
+    "4S1-13Y5",
+    "5S1-13Y5",
+    "7BG1-13Y5",
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0112_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 4K1 removed with 13 connections",
+   "elements": [
+    "4K1"
+   ],
+   "connections": [
+    [
+     "4K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K3",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K4",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K6",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "4K1",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "4U1",
+     "4K1",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "12K3",
+    "12K4",
+    "12K6",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6",
+    "4K1",
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0113_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 14K6 removed with 10 connections",
+   "elements": [
+    "14K6"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "14K6",
+     "13Y6",
+     "power"
+    ],
+    [
+     "14U1",
+     "14K6",
+     "control"
+    ],
+    [
+     "4K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "4K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "6K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "8K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "13Y6",
+    "14K6",
+    "14U1",
+    "4K1",
+    "4K2",
+    "6K1",
+    "6K2",
+    "8K1",
+    "8K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y6",
+    "4S1-13Y6",
+    "5S1-13Y6",
+    "7BG1-13Y6",
+    "9B1-13Y6"
+   ]
+  },
+  {
+   "id": "v0114_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 4U1 removed with 14 connections",
+   "elements": [
+    "4U1"
+   ],
+   "connections": [
+    [
+     "12K1",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "12K3",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "12K4",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "12K5",
+     "4U1",
+     "info"
+    ],
+    [
+     "4K1",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "4K2",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "4S1.1",
+     "4U1",
+     "safety_input"
+    ],
+    [
+     "4S1.2",
+     "4U1",
+     "safety_input"
+    ],
+    [
+     "4U1",
+     "14U1",
+     "info"
+    ],
+    [
+     "4U1",
+     "4K1",
+     "safety_output"
+    ],
+    [
+     "4U1",
+     "4K2",
+     "safety_output"
+    ],
+    [
+     "5S1.1",
+     "4U1",
+     "safety_input"
+    ],
+    [
+     "5S1.2",
+     "4U1",
+     "safety_input"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "12K3",
+    "12K4",
+    "12K5",
+    "14U1",
+    "4K1",
+    "4K2",
+    "4S1.1",
+    "4S1.2",
+    "4U1",
+    "5S1.1",
+    "5S1.2"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0115_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 8K2 removed with 10 connections",
+   "elements": [
+    "8K2"
+   ],
+   "connections": [
+    [
+     "8K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "8K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "8K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "8K2",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "8U1",
+     "8K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6",
+    "8K2",
+    "8U1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0116_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 6K1 removed with 10 connections",
+   "elements": [
+    "6K1"
+   ],
+   "connections": [
+    [
+     "6K1",
+     "12K1",
+     "control"
+    ],
+    [
+     "6K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K1",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K2",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K3",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K4",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K5",
+     "control"
+    ],
+    [
+     "6K1",
+     "14K6",
+     "control"
+    ],
+    [
+     "6K1",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "6U1",
+     "6K1",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K2",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6",
+    "6K1",
+    "6U1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0117_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 12K2 removed with 15 connections",
+   "elements": [
+    "12K2"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "10K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "12K1",
+     "12K2",
+     "power"
+    ],
+    [
+     "12K2",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "3M1",
+     "power"
+    ],
+    [
+     "12K2",
+     "4U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "6U1",
+     "feedback"
+    ],
+    [
+     "12K2",
+     "8U1",
+     "feedback"
+    ],
+    [
+     "14U1",
+     "12K2",
+     "control"
+    ],
+    [
+     "4K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "4K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "6K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "6K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "8K1",
+     "12K2",
+     "control"
+    ],
+    [
+     "8K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K2",
+    "10U1",
+    "12K1",
+    "12K2",
+    "14U1",
+    "3M1",
+    "4K1",
+    "4K2",
+    "4U1",
+    "6K1",
+    "6K2",
+    "6U1",
+    "8K1",
+    "8K2",
+    "8U1"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0118_remove_element",
+   "kind": "remove_element",
+   "relation": "not_better",
+   "change": "element 10K2 removed with 10 connections",
+   "elements": [
+    "10K2"
+   ],
+   "connections": [
+    [
+     "10K2",
+     "10U1",
+     "feedback"
+    ],
+    [
+     "10K2",
+     "12K1",
+     "control"
+    ],
+    [
+     "10K2",
+     "12K2",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K1",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K2",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K3",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K4",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K5",
+     "control"
+    ],
+    [
+     "10K2",
+     "14K6",
+     "control"
+    ],
+    [
+     "10U1",
+     "10K2",
+     "safety_output"
+    ]
+   ],
+   "touched": [
+    "10K2",
+    "10U1",
+    "12K1",
+    "12K2",
+    "14K1",
+    "14K2",
+    "14K3",
+    "14K4",
+    "14K5",
+    "14K6"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0119_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 6K1 inserted as 6K1_s into control 6K1 -> 14K4",
+   "elements": [
+    "6K1_s"
+   ],
+   "connections": [
+    [
+     "6K1",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K4",
+    "6K1",
+    "6K1_s"
+   ],
+   "affected_functions": [
+    "7BG1-13Y4"
+   ]
+  },
+  {
+   "id": "v0120_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 14K3 inserted as 14K3_s into control 14U1 -> 14K3",
+   "elements": [
+    "14K3_s"
+   ],
+   "connections": [
+    [
+     "14U1",
+     "14K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K3",
+    "14K3_s",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0121_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 6K2 inserted as 6K2_s into control 6K2 -> 12K1",
+   "elements": [
+    "6K2_s"
+   ],
+   "connections": [
+    [
+     "6K2",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "6K2",
+    "6K2_s"
+   ],
+   "affected_functions": [
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0122_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 4K2 inserted as 4K2_s into control 4K2 -> 12K6",
+   "elements": [
+    "4K2_s"
+   ],
+   "connections": [
+    [
+     "4K2",
+     "12K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K6",
+    "4K2",
+    "4K2_s"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0123_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 8K1 inserted as 8K1_s into control 8K1 -> 14K4",
+   "elements": [
+    "8K1_s"
+   ],
+   "connections": [
+    [
+     "8K1",
+     "14K4",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K4",
+    "8K1",
+    "8K1_s"
+   ],
+   "affected_functions": [
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0124_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 6K1 inserted as 6K1_s into control 6K1 -> 14K5",
+   "elements": [
+    "6K1_s"
+   ],
+   "connections": [
+    [
+     "6K1",
+     "14K5",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K5",
+    "6K1",
+    "6K1_s"
+   ],
+   "affected_functions": [
+    "7BG1-13Y5"
+   ]
+  },
+  {
+   "id": "v0125_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 12K1 inserted as 12K1_s into power 3F1 -> 12K1",
+   "elements": [
+    "12K1_s"
+   ],
+   "connections": [
+    [
+     "3F1",
+     "12K1",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K1_s",
+    "3F1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0126_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 4K2 inserted as 4K2_s into control 4K2 -> 12K2",
+   "elements": [
+    "4K2_s"
+   ],
+   "connections": [
+    [
+     "4K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "4K2",
+    "4K2_s"
+   ],
+   "affected_functions": [
+    "4S1-3M1",
+    "5S1-3M1"
+   ]
+  },
+  {
+   "id": "v0127_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 12K3 inserted as 12K3_s into control 14U1 -> 12K3",
+   "elements": [
+    "12K3_s"
+   ],
+   "connections": [
+    [
+     "14U1",
+     "12K3",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "12K3_s",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0128_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 8K2 inserted as 8K2_s into control 8K2 -> 14K2",
+   "elements": [
+    "8K2_s"
+   ],
+   "connections": [
+    [
+     "8K2",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "8K2",
+    "8K2_s"
+   ],
+   "affected_functions": [
+    "9B1-13Y2"
+   ]
+  },
+  {
+   "id": "v0129_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 12K6 inserted as 12K6_s into control 14U1 -> 12K6",
+   "elements": [
+    "12K6_s"
+   ],
+   "connections": [
+    [
+     "14U1",
+     "12K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K6",
+    "12K6_s",
+    "14U1"
+   ],
+   "affected_functions": []
+  },
+  {
+   "id": "v0130_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 8K2 inserted as 8K2_s into control 8K2 -> 12K2",
+   "elements": [
+    "8K2_s"
+   ],
+   "connections": [
+    [
+     "8K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "8K2",
+    "8K2_s"
+   ],
+   "affected_functions": [
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0131_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 6K2 inserted as 6K2_s into control 6K2 -> 12K2",
+   "elements": [
+    "6K2_s"
+   ],
+   "connections": [
+    [
+     "6K2",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "6K2",
+    "6K2_s"
+   ],
+   "affected_functions": [
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0132_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 8K1 inserted as 8K1_s into control 8K1 -> 14K2",
+   "elements": [
+    "8K1_s"
+   ],
+   "connections": [
+    [
+     "8K1",
+     "14K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K2",
+    "8K1",
+    "8K1_s"
+   ],
+   "affected_functions": [
+    "9B1-13Y2"
+   ]
+  },
+  {
+   "id": "v0133_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 12K3 inserted as 12K3_s into power 12K3 -> 12K4",
+   "elements": [
+    "12K3_s"
+   ],
+   "connections": [
+    [
+     "12K3",
+     "12K4",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K3",
+    "12K3_s",
+    "12K4"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0134_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 10K1 inserted as 10K1_s into control 10K1 -> 14K6",
+   "elements": [
+    "10K1_s"
+   ],
+   "connections": [
+    [
+     "10K1",
+     "14K6",
+     "control"
+    ]
+   ],
+   "touched": [
+    "10K1",
+    "10K1_s",
+    "14K6"
+   ],
+   "affected_functions": [
+    "11B1-13Y6"
+   ]
+  },
+  {
+   "id": "v0135_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 8K1 inserted as 8K1_s into control 8K1 -> 12K2",
+   "elements": [
+    "8K1_s"
+   ],
+   "connections": [
+    [
+     "8K1",
+     "12K2",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K2",
+    "8K1",
+    "8K1_s"
+   ],
+   "affected_functions": [
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0136_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 4K2 inserted as 4K2_s into control 4K2 -> 14K1",
+   "elements": [
+    "4K2_s"
+   ],
+   "connections": [
+    [
+     "4K2",
+     "14K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "14K1",
+    "4K2",
+    "4K2_s"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "5S1-13Y1"
+   ]
+  },
+  {
+   "id": "v0137_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 8K2 inserted as 8K2_s into control 8K2 -> 12K1",
+   "elements": [
+    "8K2_s"
+   ],
+   "connections": [
+    [
+     "8K2",
+     "12K1",
+     "control"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "8K2",
+    "8K2_s"
+   ],
+   "affected_functions": [
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0138_insert_series_element",
+   "kind": "insert_series_element",
+   "relation": "not_better",
+   "change": "copy of 12K1 inserted as 12K1_s into power 12K1 -> 12K2",
+   "elements": [
+    "12K1_s"
+   ],
+   "connections": [
+    [
+     "12K1",
+     "12K2",
+     "power"
+    ]
+   ],
+   "touched": [
+    "12K1",
+    "12K1_s",
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0139_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 12K6 deleted (was True)",
+   "elements": [
+    "12K6"
+   ],
+   "connections": [],
+   "touched": [
+    "12K6"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0140_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter load_current_a of 14K4 deleted (was 0.1)",
+   "elements": [
+    "14K4"
+   ],
+   "connections": [],
+   "touched": [
+    "14K4"
+   ],
+   "affected_functions": [
+    "11B1-13Y4",
+    "4S1-13Y4",
+    "5S1-13Y4",
+    "7BG1-13Y4",
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0141_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 6K2 deleted (was True)",
+   "elements": [
+    "6K2"
+   ],
+   "connections": [],
+   "touched": [
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0142_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 6K2 deleted (was 1369863.0136986303)",
+   "elements": [
+    "6K2"
+   ],
+   "connections": [],
+   "touched": [
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0143_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 14K5 deleted (was 1369863.0136986303)",
+   "elements": [
+    "14K5"
+   ],
+   "connections": [],
+   "touched": [
+    "14K5"
+   ],
+   "affected_functions": [
+    "11B1-13Y5",
+    "4S1-13Y5",
+    "5S1-13Y5",
+    "7BG1-13Y5",
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0144_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 12K2 deleted (was True)",
+   "elements": [
+    "12K2"
+   ],
+   "connections": [],
+   "touched": [
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0145_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter load_current_a of 12K3 deleted (was 2.0)",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [],
+   "touched": [
+    "12K3"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0146_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 12K3 deleted (was True)",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [],
+   "touched": [
+    "12K3"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0147_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 14K3 deleted (was 1369863.0136986303)",
+   "elements": [
+    "14K3"
+   ],
+   "connections": [],
+   "touched": [
+    "14K3"
+   ],
+   "affected_functions": [
+    "11B1-13Y3",
+    "4S1-13Y3",
+    "5S1-13Y3",
+    "7BG1-13Y3",
+    "9B1-13Y3"
+   ]
+  },
+  {
+   "id": "v0148_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 14K2 deleted (was 1369863.0136986303)",
+   "elements": [
+    "14K2"
+   ],
+   "connections": [],
+   "touched": [
+    "14K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y2",
+    "4S1-13Y2",
+    "5S1-13Y2",
+    "7BG1-13Y2",
+    "9B1-13Y2"
+   ]
+  },
+  {
+   "id": "v0149_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 12K1 deleted (was True)",
+   "elements": [
+    "12K1"
+   ],
+   "connections": [],
+   "touched": [
+    "12K1"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0150_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter pfhd_per_hour of 10U1 deleted (was 2.31e-09)",
+   "elements": [
+    "10U1"
+   ],
+   "connections": [],
+   "touched": [
+    "10U1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0151_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 14K1 deleted (was 1369863.0136986303)",
+   "elements": [
+    "14K1"
+   ],
+   "connections": [],
+   "touched": [
+    "14K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "4S1-13Y1",
+    "5S1-13Y1",
+    "7BG1-13Y1",
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0152_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter rated_current_a of 12K3 deleted (was 2.0)",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [],
+   "touched": [
+    "12K3"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0153_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 12K4 deleted (was 616438.3561643836)",
+   "elements": [
+    "12K4"
+   ],
+   "connections": [],
+   "touched": [
+    "12K4"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0154_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter load_current_a of 14K6 deleted (was 0.1)",
+   "elements": [
+    "14K6"
+   ],
+   "connections": [],
+   "touched": [
+    "14K6"
+   ],
+   "affected_functions": [
+    "11B1-13Y6",
+    "4S1-13Y6",
+    "5S1-13Y6",
+    "7BG1-13Y6",
+    "9B1-13Y6"
+   ]
+  },
+  {
+   "id": "v0155_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter rated_current_a of 12K2 deleted (was 12.0)",
+   "elements": [
+    "12K2"
+   ],
+   "connections": [],
+   "touched": [
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0156_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter rated_current_a of 14K5 deleted (was 3.0)",
+   "elements": [
+    "14K5"
+   ],
+   "connections": [],
+   "touched": [
+    "14K5"
+   ],
+   "affected_functions": [
+    "11B1-13Y5",
+    "4S1-13Y5",
+    "5S1-13Y5",
+    "7BG1-13Y5",
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0157_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 4K1 deleted (was 1369863.0136986303)",
+   "elements": [
+    "4K1"
+   ],
+   "connections": [],
+   "touched": [
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0158_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter pl of 4U1 deleted (was 'e')",
+   "elements": [
+    "4U1"
+   ],
+   "connections": [],
+   "touched": [
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0159_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter pl of 8U1 deleted (was 'e')",
+   "elements": [
+    "8U1"
+   ],
+   "connections": [],
+   "touched": [
+    "8U1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0160_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter load_current_a of 14K1 deleted (was 0.1)",
+   "elements": [
+    "14K1"
+   ],
+   "connections": [],
+   "touched": [
+    "14K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "4S1-13Y1",
+    "5S1-13Y1",
+    "7BG1-13Y1",
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0161_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 14K4 deleted (was 1369863.0136986303)",
+   "elements": [
+    "14K4"
+   ],
+   "connections": [],
+   "touched": [
+    "14K4"
+   ],
+   "affected_functions": [
+    "11B1-13Y4",
+    "4S1-13Y4",
+    "5S1-13Y4",
+    "7BG1-13Y4",
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0162_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 14K1 deleted (was True)",
+   "elements": [
+    "14K1"
+   ],
+   "connections": [],
+   "touched": [
+    "14K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "4S1-13Y1",
+    "5S1-13Y1",
+    "7BG1-13Y1",
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0163_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 10K1 deleted (was 1369863.0136986303)",
+   "elements": [
+    "10K1"
+   ],
+   "connections": [],
+   "touched": [
+    "10K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0164_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter rated_current_a of 8K2 deleted (was 2.0)",
+   "elements": [
+    "8K2"
+   ],
+   "connections": [],
+   "touched": [
+    "8K2"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0165_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter well_tried of 10K1 deleted (was True)",
+   "elements": [
+    "10K1"
+   ],
+   "connections": [],
+   "touched": [
+    "10K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0166_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter rated_current_a of 14K2 deleted (was 3.0)",
+   "elements": [
+    "14K2"
+   ],
+   "connections": [],
+   "touched": [
+    "14K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y2",
+    "4S1-13Y2",
+    "5S1-13Y2",
+    "7BG1-13Y2",
+    "9B1-13Y2"
+   ]
+  },
+  {
+   "id": "v0167_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter rated_current_a of 6K2 deleted (was 2.0)",
+   "elements": [
+    "6K2"
+   ],
+   "connections": [],
+   "touched": [
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0168_drop_parameter",
+   "kind": "drop_parameter",
+   "relation": "not_better",
+   "change": "parameter b10d of 12K6 deleted (was 1369863.0136986303)",
+   "elements": [
+    "12K6"
+   ],
+   "connections": [],
+   "touched": [
+    "12K6"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0169_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 12K1 deleted (was 'contactor_main')",
+   "elements": [
+    "12K1"
+   ],
+   "connections": [],
+   "touched": [
+    "12K1"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0170_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 14K1 deleted (was 'relay')",
+   "elements": [
+    "14K1"
+   ],
+   "connections": [],
+   "touched": [
+    "14K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "4S1-13Y1",
+    "5S1-13Y1",
+    "7BG1-13Y1",
+    "9B1-13Y1"
+   ]
+  },
+  {
+   "id": "v0171_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 14K3 deleted (was 'relay')",
+   "elements": [
+    "14K3"
+   ],
+   "connections": [],
+   "touched": [
+    "14K3"
+   ],
+   "affected_functions": [
+    "11B1-13Y3",
+    "4S1-13Y3",
+    "5S1-13Y3",
+    "7BG1-13Y3",
+    "9B1-13Y3"
+   ]
+  },
+  {
+   "id": "v0172_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 14K5 deleted (was 'electromechanical')",
+   "elements": [
+    "14K5"
+   ],
+   "connections": [],
+   "touched": [
+    "14K5"
+   ],
+   "affected_functions": [
+    "11B1-13Y5",
+    "4S1-13Y5",
+    "5S1-13Y5",
+    "7BG1-13Y5",
+    "9B1-13Y5"
+   ]
+  },
+  {
+   "id": "v0173_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 14K3 deleted (was 'electromechanical')",
+   "elements": [
+    "14K3"
+   ],
+   "connections": [],
+   "touched": [
+    "14K3"
+   ],
+   "affected_functions": [
+    "11B1-13Y3",
+    "4S1-13Y3",
+    "5S1-13Y3",
+    "7BG1-13Y3",
+    "9B1-13Y3"
+   ]
+  },
+  {
+   "id": "v0174_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 8K1 deleted (was 'electromechanical')",
+   "elements": [
+    "8K1"
+   ],
+   "connections": [],
+   "touched": [
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0175_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 4K2 deleted (was 'relay')",
+   "elements": [
+    "4K2"
+   ],
+   "connections": [],
+   "touched": [
+    "4K2"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0176_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 10K1 deleted (was 'electromechanical')",
+   "elements": [
+    "10K1"
+   ],
+   "connections": [],
+   "touched": [
+    "10K1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0177_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 12K3 deleted (was 'contactor_main')",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [],
+   "touched": [
+    "12K3"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0178_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 4K1 deleted (was 'electromechanical')",
+   "elements": [
+    "4K1"
+   ],
+   "connections": [],
+   "touched": [
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0179_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute safety_rated of 4U1 deleted (was True)",
+   "elements": [
+    "4U1"
+   ],
+   "connections": [],
+   "touched": [
+    "4U1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0180_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 12K1 deleted (was 'electromechanical')",
+   "elements": [
+    "12K1"
+   ],
+   "connections": [],
+   "touched": [
+    "12K1"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0181_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute safety_rated of 10U1 deleted (was True)",
+   "elements": [
+    "10U1"
+   ],
+   "connections": [],
+   "touched": [
+    "10U1"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0182_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 12K6 deleted (was 'contactor_main')",
+   "elements": [
+    "12K6"
+   ],
+   "connections": [],
+   "touched": [
+    "12K6"
+   ],
+   "affected_functions": [
+    "4S1-3H1",
+    "5S1-3H1"
+   ]
+  },
+  {
+   "id": "v0183_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 8K1 deleted (was 'relay')",
+   "elements": [
+    "8K1"
+   ],
+   "connections": [],
+   "touched": [
+    "8K1"
+   ],
+   "affected_functions": [
+    "9B1-13Y1",
+    "9B1-13Y2",
+    "9B1-13Y3",
+    "9B1-13Y4",
+    "9B1-13Y5",
+    "9B1-13Y6",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0184_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 12K2 deleted (was 'electromechanical')",
+   "elements": [
+    "12K2"
+   ],
+   "connections": [],
+   "touched": [
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0185_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 6K2 deleted (was 'electromechanical')",
+   "elements": [
+    "6K2"
+   ],
+   "connections": [],
+   "touched": [
+    "6K2"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0186_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 6K1 deleted (was 'relay')",
+   "elements": [
+    "6K1"
+   ],
+   "connections": [],
+   "touched": [
+    "6K1"
+   ],
+   "affected_functions": [
+    "7BG1-13Y1",
+    "7BG1-13Y2",
+    "7BG1-13Y3",
+    "7BG1-13Y4",
+    "7BG1-13Y5",
+    "7BG1-13Y6",
+    "7BG1-3M1"
+   ]
+  },
+  {
+   "id": "v0187_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 10K2 deleted (was 'relay')",
+   "elements": [
+    "10K2"
+   ],
+   "connections": [],
+   "touched": [
+    "10K2"
+   ],
+   "affected_functions": [
+    "11B1-13Y1",
+    "11B1-13Y2",
+    "11B1-13Y3",
+    "11B1-13Y4",
+    "11B1-13Y5",
+    "11B1-13Y6",
+    "11B1-3M1"
+   ]
+  },
+  {
+   "id": "v0188_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 14K4 deleted (was 'electromechanical')",
+   "elements": [
+    "14K4"
+   ],
+   "connections": [],
+   "touched": [
+    "14K4"
+   ],
+   "affected_functions": [
+    "11B1-13Y4",
+    "4S1-13Y4",
+    "5S1-13Y4",
+    "7BG1-13Y4",
+    "9B1-13Y4"
+   ]
+  },
+  {
+   "id": "v0189_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 12K2 deleted (was 'contactor_main')",
+   "elements": [
+    "12K2"
+   ],
+   "connections": [],
+   "touched": [
+    "12K2"
+   ],
+   "affected_functions": [
+    "11B1-3M1",
+    "4S1-3M1",
+    "5S1-3M1",
+    "7BG1-3M1",
+    "9B1-3M1"
+   ]
+  },
+  {
+   "id": "v0190_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 12K3 deleted (was 'electromechanical')",
+   "elements": [
+    "12K3"
+   ],
+   "connections": [],
+   "touched": [
+    "12K3"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0191_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute device_class of 12K4 deleted (was 'electromechanical')",
+   "elements": [
+    "12K4"
+   ],
+   "connections": [],
+   "touched": [
+    "12K4"
+   ],
+   "affected_functions": [
+    "4S1-3M2",
+    "5S1-3M2"
+   ]
+  },
+  {
+   "id": "v0192_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 14K6 deleted (was 'relay')",
+   "elements": [
+    "14K6"
+   ],
+   "connections": [],
+   "touched": [
+    "14K6"
+   ],
+   "affected_functions": [
+    "11B1-13Y6",
+    "4S1-13Y6",
+    "5S1-13Y6",
+    "7BG1-13Y6",
+    "9B1-13Y6"
+   ]
+  },
+  {
+   "id": "v0193_drop_attribute",
+   "kind": "drop_attribute",
+   "relation": "not_better",
+   "change": "attribute d3_type of 4K1 deleted (was 'relay')",
+   "elements": [
+    "4K1"
+   ],
+   "connections": [],
+   "touched": [
+    "4K1"
+   ],
+   "affected_functions": [
+    "4S1-13Y1",
+    "4S1-13Y2",
+    "4S1-13Y3",
+    "4S1-13Y4",
+    "4S1-13Y5",
+    "4S1-13Y6",
+    "4S1-3H1",
+    "4S1-3M1",
+    "4S1-3M2",
+    "5S1-13Y1",
+    "5S1-13Y2",
+    "5S1-13Y3",
+    "5S1-13Y4",
+    "5S1-13Y5",
+    "5S1-13Y6",
+    "5S1-3H1",
+    "5S1-3M1",
+    "5S1-3M2"
+   ]
+  }
+ ]
+}
