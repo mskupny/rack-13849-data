@@ -1,0 +1,442 @@
+# RACK module — EN ISO 13849-1, electrical domain (rack_module_13849_electric)
+#
+# Structural layer (Document I.3, sections 2-3): axioms and grouping rule.
+# Parametric layer (Document I.3, section 4): refine constructs narrowing the
+# group to a category; operators realized by plugins.
+#
+# Everything the module relies on is declared in this file: relation layers,
+# node roles, class values, the analysis unit (with the values of the
+# application as its value fields), assumed values, groups and operators. The core supplies the language and the primitives.
+#
+# Core primitives used by the structural layer (Document I.4):
+#   paths(i, ee)        simple paths input -> end effector in G_paths
+#   count(...)          cardinality of a collection
+#   member_count(n)     number of raw elements (channels) of functional node n
+#   function_channels(i, ee) / function_components(i, ee)
+#                       channels and raw elements of the function i -> ee
+#   type(n)             node role (Input / Logic / EndEffector / ...)
+#   lineage(i)          Logic nodes allowed for the safety function of input i
+#   feedback_sources(n) nodes reporting to n via feedback edges
+#   feedback_targets(n) nodes n reports to via feedback edges
+#
+# Parametric operators (declared below, realized by plugins):
+#   ccf_ok, dc_class, mttf_class, has_periodic_test, well_tried, performance_level
+# Values of the application (value fields of the unit, set per safety function): sf.n_op, sf.dc_cross_static
+
+# --- Vocabulary: structural roles of electrical relation types ---
+edge_types PathEdge     = { control, safety_output, safety_input, power }
+edge_types ChannelEdge  = { control, safety_input, input }
+edge_types LineageEdge  = { safety_input, input }
+edge_types FeedbackEdge = { feedback }
+edge_types SupplyEdge   = { power }    # energy, not signal: a channel ends at
+                                        # its last signal-entered element
+edge_types SenseEdge    = { }          # no satellite expansion in this module
+
+# --- Vocabulary: node roles (the IO of each netlist element) and class values ---
+roles = { Input, Logic, EndEffector, Accessory }
+values MttfClass = { none, low, medium, high }     # EN ISO 13849-1, Table 4
+values DcClass   = { none, low, medium, high }     # EN ISO 13849-1, Table 5
+
+# --- Analysis unit: the safety function ---
+# Its instances are defined in the analysis: each definition binds `input` and
+# `output` to netlist elements, by name (3S3 -> exactly that element) or by type
+# (type EmergencyStop -> one function per matching element). A binding whose
+# nodes have other roles, or with no path from input to output, is an error.
+unit SafetyFunction {
+    input  : Node of Input
+    output : Node of EndEffector
+    # values of the application, given for each safety function in its definition
+    # (they describe how the machine is used, not the schematic)
+    n_op   : Number unit "1/a" doc "Mean number of annual operations (ISO 13849-1, Annex C): MTTFd = B10d / (0.1 n_op) for every element given by B10d"
+    dc_cross_static : Number unit "%" default 60 doc "DC of a multi-channel input whose channels are compared by one logic without dynamic test (Table E.1: 0-99 % depending on how often the signal changes); default 60 % = DC low (Table 7)"
+    require exists_path(input, output)
+}
+
+# ────────────────────────────────────────────────────────────────────────────
+# STRUCTURAL LAYER
+# ────────────────────────────────────────────────────────────────────────────
+
+# --- Axiom: input redundancy (Axis A) ---
+# The safety-function input is at least two-channel. A two-contact switch
+# modelled as B1.1 + B1.2 forms functional node B1 with member_count(B1) = 2.
+# The measure concerns the input of THIS function only; channels(n) on a
+# shared safety controller would count the inputs of all functions at once.
+axiom InputRedundancy {
+    forall sf in SafetyFunction
+    require member_count(sf.input) >= 2
+}
+
+# --- Axiom: path redundancy (Axis B) ---
+# At least two independent ways to de-energise the end effector. Each runs from
+# the input to an element that interrupts the supply of the end effector (the
+# first element left by a power relation: contactor in the motor line, drive,
+# contact switching the supply of an output module). The two must not share any
+# element, so that no single fault defeats both. Transparent, i.e. allowed in
+# both: the safety logic that reads the input and the cascade of safety modules
+# behind it (a module driven by a safety output that drives others by a safety
+# output, e.g. an expansion module); their own redundancy is a property of the
+# device, judged in the parametric layer. The interrupter itself is never
+# transparent: one contactor for the load, or one drive with a single STO input,
+# is a single point of failure. A contact of one interrupter in the coil circuit
+# of another does not join their ways (it only adds a condition).
+axiom RedundantPaths {
+    forall sf in SafetyFunction
+    require count(independent_interrupters(sf.input, sf.output,
+                                           lineage(sf.input), safety_output)) >= 2
+}
+
+# --- Axiom: monitoring / feedback ---
+# Monitoring may be direct (a path node reports to a Logic node via feedback)
+# or indirect (a sensor attached to an EndEffector reports to a Logic node).
+# EN ISO 13849-1 permits indirect diagnostic monitoring (e.g. encoder on motor).
+#
+# Primitives:
+#   feedback_targets(n)  — nodes n reports TO via feedback edges
+#   feedback_sources(n)  — nodes that report TO n via feedback edges
+# Direct:   Logic node n receives feedback from another node on the same path.
+# Indirect: chain EndEffector --feedback--> sat --feedback--> Logic(n),
+#           i.e. sat in feedback_targets(ee) AND n in feedback_targets(sat).
+axiom Feedback {
+    forall sf in SafetyFunction
+    require exists p in paths(sf.input, sf.output) :
+        exists n in p :
+            type(n) = Logic
+            and n in lineage(sf.input)
+            and (
+                exists src in feedback_sources(n) :
+                    src in p
+                or
+                exists ee in p :
+                    type(ee) = EndEffector
+                    and exists sat in feedback_targets(ee) :
+                        n in feedback_targets(sat)
+            )
+    evidence p, n, src, ee, sat     # the path, the monitoring logic node and the
+                                    # reporting node (direct) or end effector and
+                                    # sensor (indirect) that made the axiom true
+}
+
+# --- Grouping rule ---
+# Conjunction of the three structural properties gives group {3,4}:
+#   input two-channel  AND  redundant paths  AND  monitoring present.
+rule GroupClassification {
+    when InputRedundancy and RedundantPaths and Feedback
+    then set group = CAT_3_4
+
+    otherwise
+    then set group = CAT_B_1
+}
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# PARAMETRIC LAYER
+# EN ISO 13849-1, section 6.1.3.2 NOTE 3 (Cat.3/4) and section 6.1.6 (CCF)
+#
+# Class values (MttfClass, DcClass: none/low/medium/high) are compared by
+# equality only; the language has no ordered class scale.
+# function_channels(sf.input, sf.output) / function_components(sf.input, sf.output)
+# are the channel and component sets of the safety function (input -> end
+# effector). dc_class(sf.n_op, sf.dc_cross_static) is the class of one DCavg over
+# all components of the function (Annex E, formula E.1). refine is executed:
+# degradation first, then the first confirmed set-category branch (module order);
+# no category is assigned by default — with no confirmed branch it is UNKNOWN.
+# ────────────────────────────────────────────────────────────────────────────
+
+# narrow CAT_3_4 → category 4
+# EN ISO 13849-1, §6.1.3.2 NOTE 3: DCavg high, MTTFd high (all channels), CCF ok
+refine Category4 from CAT_3_4 {
+    when ccf_ok
+         and dc_class(sf.n_op, sf.dc_cross_static) = high
+         and forall k in function_channels(sf.input, sf.output) : mttf_class(k, sf.n_op) = high
+    then set category = 4
+    requires DC from graph or library
+    requires MTTFd from library
+    requires CCF from library or graph
+}
+
+# narrow CAT_3_4 → category 3
+# EN ISO 13849-1, §6.1.3.2 NOTE 3: DCavg at least low (not none),
+# MTTFd of each channel low to high (known), CCF ok
+refine Category3 from CAT_3_4 {
+    when ccf_ok
+         and not (dc_class(sf.n_op, sf.dc_cross_static) = none)
+         and forall k in function_channels(sf.input, sf.output) :
+             (mttf_class(k, sf.n_op) = low or mttf_class(k, sf.n_op) = medium or mttf_class(k, sf.n_op) = high)
+    then set category = 3
+    requires DC from graph or library
+    requires MTTFd from library
+    requires CCF from library or graph
+}
+
+# CCF missing: degrade to CAT_B_1
+# EN ISO 13849-1, §6.1.6: CCF is a necessary condition for redundant categories
+refine DegradeNoCCF from CAT_3_4 {
+    when not ccf_ok
+    then degrades_to CAT_B_1
+    requires CCF from library or graph
+}
+
+# narrow CAT_B_1 → category 2 (temporal exception)
+refine Category2 from CAT_B_1 {
+    when has_periodic_test and ccf_ok
+    then set category = 2
+    requires TE from graph
+    requires CCF from library or graph
+}
+
+# narrow CAT_B_1 → category 1
+# EN ISO 13849-1, 6.2.4: well-tried components, MTTFd of the channel high.
+# Single-channel group: the function has category 1 when at least one of its
+# channels meets the conditions (that channel performs the safety function);
+# the other shutdown paths are not assessed. Devices with a manufacturer PL/PFHd
+# (DeviceType1) are subsystems of their own and are not checked for well_tried.
+refine Category1 from CAT_B_1 {
+    when exists k in function_channels(sf.input, sf.output) :
+         (forall c in members(k) : (param(c, parameter_model) = "DeviceType1" or well_tried(c)))
+         and mttf_class(k, sf.n_op) = high
+    then set category = 1
+    requires well_tried from library
+    requires MTTFd from library
+}
+
+# category B — EN ISO 13849-1, 6.2.3: MTTFd of the channel low to medium
+# (at least one channel of the function with a known MTTFd class),
+# DCavg none, CCF not relevant. Assigned only on its own condition, never by
+# default: with no confirmed branch the category stays UNKNOWN. A channel MTTFd
+# above medium is allowed and counts as medium in the PL (Table K.1 gives no
+# category-B values above 30 years). Basic safety principles (6.2.3) are not
+# evaluated by any operator of this module.
+refine CategoryB from CAT_B_1 {
+    when exists k in function_channels(sf.input, sf.output) :
+         (mttf_class(k, sf.n_op) = low or mttf_class(k, sf.n_op) = medium or mttf_class(k, sf.n_op) = high)
+    then set category = B
+    requires MTTFd from library
+}
+
+# ────────────────────────────────────────────────────────────────────────────
+# DERIVED VALUES — computed for each safety function once its category is known
+# EN ISO 13849-1, 4.5 / 6.3 / Annex K: subsystems split at devices with a
+# manufacturer PL/PFHd (DeviceType1); per subsystem MTTFd of the channels
+# (symmetrised, Annex D.2), DCavg and the function category give PFHd from
+# Table K.1; PFHd of the subsystems are added; PL from the total PFHd.
+# ────────────────────────────────────────────────────────────────────────────
+
+derive pl = performance_level(sf.n_op, sf.dc_cross_static)
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# ASSUMED VALUES — used only when the analysis enables assumed values; applied
+# to elements whose slot is empty (library, user and computed values win) and
+# marked `assumed` in the result. Change them here.
+# ────────────────────────────────────────────────────────────────────────────
+
+# Typical B10D of EN ISO 13849-1:2023, Table C.1, for components without
+# manufacturer data (no B10D, no MTTFd). Rules apply in module order; for one
+# device kind the first rule whose conditions hold gives the value.
+# - footnote b (position switches, emergency stop devices, push buttons): only
+#   when fault exclusion for direct opening action is possible -> positive_opening;
+# - footnote d (relays, proximity switches, contactors): "small load" is taken as
+#   at most 20 % of the rated current (load_current_a <= 0.2 * rated_current_a);
+#   without both currents the nominal-load value applies;
+# - position switches (also guard interlocking switches): the row "separate actuator, guard locking" (2 000 000)
+#   is used, the type of actuator is not known from the schematic.
+# The MTTFd follows from B10D and n_op (Annex C.4); T10D = B10D / n_op is
+# reported with it. A B10D assumed here blocks the 10-year rule below.
+assume b10d = 100000 for Input
+    where device_kind = emergency_stop
+    where positive_opening = true
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: emergency stop devices, B10D = 100 000 (footnote b: direct opening action)"
+
+assume b10d = 100000 for Input
+    where device_kind = enabling_switch
+    where positive_opening = true
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: push buttons (e.g. enabling switches), B10D = 100 000 (footnote b: direct opening action)"
+
+assume b10d = 100000 for Input
+    where device_kind = pushbutton
+    where positive_opening = true
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: push buttons, B10D = 100 000 (footnote b: direct opening action)"
+
+assume b10d = 100000 for Input
+    where device_kind = stop_button
+    where positive_opening = true
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: push buttons, B10D = 100 000 (footnote b: direct opening action)"
+
+assume b10d = 2000000 for Input
+    where device_kind = position_switch
+    where positive_opening = true
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: position switches with separate actuator, guard-locking, B10D = 2 000 000 (footnote b: direct opening action)"
+
+assume b10d = 2000000 for Input
+    where device_kind = guard_switch
+    where positive_opening = true
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: position switches (guard interlocking) with separate actuator, guard-locking, B10D = 2 000 000 (footnote b: direct opening action)"
+
+assume b10d = 20000000 for Input
+    where device_kind = proximity_switch
+    where load_current_a <= 0.2 * rated_current_a
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: proximity switches with small load, B10D = 20 000 000 (footnote d: load <= 20 % of rated current)"
+
+assume b10d = 400000 for Input
+    where device_kind = proximity_switch
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: proximity switches with nominal load, B10D = 400 000"
+
+assume b10d = 20000000 for Logic
+    where device_kind = relay
+    where load_current_a <= 0.2 * rated_current_a
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: relays and contactor relays with small load, B10D = 20 000 000 (footnote d: load <= 20 % of rated current)"
+
+assume b10d = 400000 for Logic
+    where device_kind = relay
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: relays and contactor relays with nominal load, B10D = 400 000"
+
+assume b10d = 20000000 for Logic
+    where device_kind = contactor
+    where load_current_a <= 0.2 * rated_current_a
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: contactors with small load, B10D = 20 000 000 (footnote d: load <= 20 % of rated current)"
+
+assume b10d = 1300000 for Logic
+    where device_kind = contactor
+    unless has mttfd_years
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1:2023, Table C.1: contactors with nominal load, B10D = 1 300 000"
+
+# MTTFd = 10 years only when the element has no other source of failure data
+assume mttfd_years = 10 for Input, Logic
+    unless has b10d
+    unless wt_principles = false
+    unless parameter_model = DeviceType1
+    method "EN ISO 13849-1, 6.1.4 d): MTTFd = 10 years when no data are available and the basic and well-tried safety principles are fulfilled"
+
+assume dc_percent = 60 for Logic
+    where device_class = electronic
+    unless parameter_model = DeviceType1
+    method "dc_measure=assumed: DC 60% for electronic logic without a declared measure (e.g. fault detection by the process, ISO 13849-1 Table E.1); replaced by behavioural analysis (WP2) when performed"
+
+# Conditions of ISO 13849-2, Table D.3 taken as fulfilled for elements of a D.3
+# type when no value is given: environmental influences considered, and
+# conformity to the product standard for the rows without further conditions.
+# A category reached with such a value is marked as resting on assumed values.
+assume attribute env_influences = true for Input, Logic, Accessory
+    where has d3_type
+    unless wt_principles = false
+    method "ISO 13849-2, Table D.3: environmental influences taken into account (assumed)"
+
+assume attribute standard_compliant = true for Input, Logic, Accessory
+    where d3_type = estop
+    unless wt_principles = false
+    method "ISO 13849-2, Table D.3: emergency stop device to ISO 13850 / IEC 60947-5-5 (assumed)"
+
+assume attribute standard_compliant = true for Input, Logic, Accessory
+    where d3_type = switch_positive
+    unless wt_principles = false
+    method "ISO 13849-2, Table D.3: switch with positive mode actuation to IEC 60947-5-1 Annex K (assumed)"
+
+assume attribute standard_compliant = true for Input, Logic, Accessory
+    where d3_type = fuse
+    unless wt_principles = false
+    method "ISO 13849-2, Table D.3: fuse to IEC 60269-1 (assumed)"
+
+assume attribute standard_compliant = true for Input, Logic, Accessory
+    where d3_type = breaker
+    unless wt_principles = false
+    method "ISO 13849-2, Table D.3: circuit breaker to IEC 60947-2 (assumed)"
+
+assume attribute standard_compliant = true for Input, Logic, Accessory
+    where d3_type = disconnector
+    unless wt_principles = false
+    method "ISO 13849-2, Table D.3: disconnector to IEC 60947-3 (assumed)"
+
+# Result view: labels and layout of the derived values (PL), realization notes
+# (T10D) and blocking elements in the Axioms tab and the report. Presentation
+# only; it does not affect any verdict.
+view "plugins/result_view.json"
+
+# ────────────────────────────────────────────────────────────────────────────
+# VOCABULARY — group and operator declarations
+# Required by the semantic analyzer for gating and layer-isolation checks.
+# ────────────────────────────────────────────────────────────────────────────
+
+# Groups: safety categories partitioned into two layers.
+# Rank: lower rank = lower group (for degrades_to direction check).
+group CAT_3_4 {
+    members: { 3, 4 }
+    rank: 2
+}
+group CAT_B_1 {
+    members: { B, 1, 2 }
+    rank: 1
+}
+
+# Parametric operators declared to the analyzer (realization = plugin:
+# computed from library or graph data at execution time, not by axioms).
+operator ccf_ok : () -> Bool {
+    layer: parametric
+    necessary: true
+    realization: plugin
+    binding: ccf_ok
+}
+operator dc_class : (Number, Number) -> DcClass {
+    layer: parametric
+    necessary: false
+    realization: plugin
+    binding: dc_class
+}
+operator mttf_class : (Channel, Number) -> MttfClass {
+    layer: parametric
+    necessary: false
+    realization: plugin
+    binding: mttf_class
+}
+operator has_periodic_test : () -> Bool {
+    layer: parametric
+    necessary: false
+    realization: plugin
+    binding: has_periodic_test
+}
+operator well_tried : (Component) -> Bool {
+    layer: parametric
+    necessary: false
+    realization: plugin
+    binding: well_tried
+}
+operator performance_level : (Number, Number) -> PLResult {
+    layer: parametric
+    necessary: false
+    realization: plugin
+    binding: performance_level
+}

@@ -1,0 +1,160 @@
+# RACK module — EN ISO 13849-1, controller program (rack_module_13849_software)
+#
+# Diagnostic coverage in the program: for every feedback input (%I) and every
+# output (%Q) the module states whether the input reaches the output, by which
+# measure (direct: past no fault latch; indirect: through a fault latch only),
+# and whether a process variable can override it. Every cell carries the DC value
+# of its measure, so that the analysis of the schematic can take it as it is; the
+# module assigns no category: it supplies the fact that the schematic cannot supply.
+#
+# The netlist is the program netlist of one controller (step 1, Code to netlist):
+# tags, data-block fields, gates, memories, operations and blocks, with the signal
+# flow between them.
+#
+# Core primitives used: exists_path, exists_path_avoiding.
+# Operators of the domain (declared below, realized by plugins/coverage.py):
+#   fault_latches, timers, process_override, override_sources,
+#   coverage_evidence, coverage_cell
+
+# --- Vocabulary: node roles (the IO of each netlist element) ---
+roles = { Input, Output, Variable, Gate, Memory, Operation, Block }
+
+# --- Vocabulary: structural roles of the connection types ---
+# The signal path runs over signal, negated signal, set, reset and enable
+# connections. Data connections (operands of operations and comparisons), calls
+# and block membership are not part of it.
+edge_types PathEdge     = { signal, signal_negated, set, reset, enable }
+edge_types ChannelEdge  = { }          # channels are counted on the schematic, not in the program
+edge_types LineageEdge  = { }
+edge_types FeedbackEdge = { }
+edge_types SupplyEdge   = { }
+edge_types SenseEdge    = { }
+
+# --- Class values: the measure of a cell ---
+values Measure = { direct, indirect, none }
+
+# --- Analysis unit: one cell of the coverage matrix ---
+# Its instances are defined in the analysis. Binding both fields by type
+# (feedback: type Input, output: type Output) gives the whole matrix: one cell
+# for every input and every output of the controller. The unit has no `require`:
+# a cell whose input does not reach the output is a result (measure none), not
+# an error of the definition.
+unit CoverageCell {
+    feedback : Node of Input        # %I — to_terminal on the schematic
+    output   : Node of Output       # %Q — from_terminal on the schematic
+}
+
+# ────────────────────────────────────────────────────────────────────────────
+# AXIOMS
+# ────────────────────────────────────────────────────────────────────────────
+
+# --- Axiom: the signal reaches the output ---
+axiom Reaches {
+    forall c in CoverageCell
+    require exists_path(c.feedback, c.output)
+}
+
+# --- Axiom: direct path (axis 2) ---
+# A path to the output exists that passes no fault latch. Timers, edge
+# detectors, counters and NOT gates on the path are neutral.
+axiom DirectPath {
+    forall c in CoverageCell
+    require exists_path_avoiding(c.feedback, c.output, fault_latches())
+}
+
+# --- Axiom: override by a process variable (axis 1, orthogonal to the measure) ---
+# On a path from the input to the output lies a gate at which a process variable
+# (data-block field, memory bit) can force the value that keeps the output on:
+# an OR gate in the sense of permission, an AND gate in the sense of fault. A
+# co-input that descends from its own gate is a holding contact and is left out.
+# The flag is collected over all paths of the cell; `bypass` names the gate and
+# the variable of each.
+axiom Bypassable {
+    forall c in CoverageCell
+    require process_override(c.feedback, c.output)
+}
+
+# --- Rule: the measure of the cell ---
+#   reaches, past no fault latch      -> direct
+#   reaches, through a fault latch only -> indirect
+#   does not reach                    -> none (the input is ignored by this output)
+rule CoverageMeasure {
+    when Reaches and DirectPath
+    then set group = direct
+
+    when Reaches
+    then set group = indirect
+
+    otherwise
+    then set group = none
+}
+
+# ────────────────────────────────────────────────────────────────────────────
+# RESULT OF THE CELL
+# ────────────────────────────────────────────────────────────────────────────
+
+# Witness: shortest path, fault latches and timers on the paths, polarity,
+# co-inputs of the gates on the paths (other %I: raw observation, a redundant pair
+# is judged on the schematic; %Q: comparison with an output state).
+derive bypass   = override_sources(sf.feedback, sf.output)
+derive evidence = coverage_evidence(sf.feedback, sf.output)
+
+# The cell as the schematic takes it (step 2, result bound to the controller):
+# output and feedback input by address, the measure and its DC value (Table E.1:
+# direct 99 %, indirect 90 %, none 0 % — plugins/coverage.json), the override
+# flag with a general note. An override does not change the value.
+derive cell = coverage_cell(sf.feedback, sf.output)
+
+# ────────────────────────────────────────────────────────────────────────────
+# VOCABULARY — groups and operators
+# ────────────────────────────────────────────────────────────────────────────
+
+group direct {
+    members: { direct }
+    rank: 3
+}
+group indirect {
+    members: { indirect }
+    rank: 2
+}
+group none {
+    members: { none }
+    rank: 1
+}
+
+operator fault_latches : () -> NodeSet {
+    layer: structural
+    necessary: false
+    realization: plugin
+    binding: "plugins/coverage.py::fault_latches"
+}
+operator timers : () -> NodeSet {
+    layer: structural
+    necessary: false
+    realization: plugin
+    binding: "plugins/coverage.py::timers"
+}
+operator process_override : (Node, Node) -> Bool {
+    layer: structural
+    necessary: false
+    realization: plugin
+    binding: "plugins/coverage.py::process_override"
+}
+operator override_sources : (Node, Node) -> List {
+    layer: structural
+    necessary: false
+    realization: plugin
+    binding: "plugins/coverage.py::override_sources"
+}
+operator coverage_evidence : (Node, Node) -> Record {
+    layer: structural
+    necessary: false
+    realization: plugin
+    binding: "plugins/coverage.py::coverage_evidence"
+}
+operator coverage_cell : (Node, Node) -> Record {
+    layer: structural
+    necessary: false
+    realization: plugin
+    binding: "plugins/coverage.py::coverage_cell"
+}
